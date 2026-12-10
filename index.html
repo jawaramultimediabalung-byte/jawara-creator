@@ -1089,8 +1089,7 @@
         };
         const manifestBlob = new Blob([JSON.stringify(manifestObj)], { type: 'application/json' });
         const manifestEl = document.getElementById('pwa-manifest');
-        if (manifestEl) manifestEl.href = URL.createObjectURL(manifestBlob);
-
+       if (manifestEl) manifestEl.href = './manifest.json';
         if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
           const swCode = `
             self.addEventListener('install', () => self.skipWaiting());
