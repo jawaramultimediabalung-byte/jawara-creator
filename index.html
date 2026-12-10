@@ -1,0 +1,2712 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#6d28d9">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Jawara Creator">
+  <title>Jawara Creator 2026 - Jadwal Konten, Poster & Live</title>
+  <link id="pwa-manifest" rel="manifest" href="">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f4f6fb;
+      background-image:
+        radial-gradient(at 10% 0%, rgba(124, 58, 237, 0.10) 0px, transparent 48%),
+        radial-gradient(at 90% 5%, rgba(236, 72, 153, 0.10) 0px, transparent 48%),
+        radial-gradient(at 50% 95%, rgba(14, 165, 233, 0.08) 0px, transparent 50%);
+      background-attachment: fixed;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(139, 92, 246, 0.35);
+      border-radius: 9999px;
+    }
+
+    .app-tile {
+      transition: all 0.24s cubic-bezier(0.34, 1.56, 0.64, 1);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(250, 251, 255, 0.92) 100%);
+      backdrop-filter: blur(12px);
+    }
+    .app-tile:active {
+      transform: scale(0.95);
+    }
+    .app-tile:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 30px -10px rgba(109, 40, 217, 0.18);
+      border-color: rgba(139, 92, 246, 0.35);
+    }
+
+    .card-hover {
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 34px -12px rgba(79, 70, 229, 0.18);
+    }
+
+    .schedule-card-modern {
+      background: linear-gradient(180deg, #ffffff 0%, #fcfcff 100%);
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      box-shadow: 0 8px 24px -10px rgba(15, 23, 42, 0.08);
+    }
+  </style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col pb-24 md:pb-10">
+
+  <!-- LAYAR LOGIN 6 AKUN ANGGOTA TIM -->
+  <div id="login-screen" class="fixed inset-0 z-50 bg-slate-50 flex items-center justify-center p-4">
+    <div class="w-full max-w-md bg-white rounded-3xl shadow-xl border border-violet-100 p-6 sm:p-8 space-y-6">
+      <div class="text-center space-y-2">
+        <div class="w-16 h-16 mx-auto rounded-2xl bg-black p-1 shadow-lg shadow-slate-900/25 flex items-center justify-center overflow-hidden border border-slate-800">
+          <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="jawaraMetalLight" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="55%" stop-color="#e5e7eb"/>
+                <stop offset="100%" stop-color="#9ca3af"/>
+              </linearGradient>
+              <linearGradient id="jawaraMetalSide" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#d1d5db"/>
+                <stop offset="55%" stop-color="#737373"/>
+                <stop offset="100%" stop-color="#404040"/>
+              </linearGradient>
+              <linearGradient id="jawaraRedGloss" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ff3b30"/>
+                <stop offset="55%" stop-color="#dc2626"/>
+                <stop offset="100%" stop-color="#7f1d1d"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="120" fill="#050505"/>
+            <rect x="20" y="29" width="11" height="11" rx="3" fill="url(#jawaraRedGloss)"/>
+            <rect x="36" y="17" width="16" height="16" rx="3.5" fill="url(#jawaraMetalLight)"/>
+            <rect x="33" y="42" width="11" height="11" rx="2.5" fill="url(#jawaraMetalLight)"/>
+            <rect x="48" y="36" width="16" height="16" rx="3.5" fill="url(#jawaraMetalLight)"/>
+            <path d="M 76 17 L 85 22 L 85 78 C 85 90, 74 98, 56 107 C 35 97, 21 86, 21 71 L 28 71 C 28 83, 40 92, 56 99 C 68 93, 76 87, 76 78 Z" fill="url(#jawaraMetalSide)"/>
+            <path d="M 19 73 C 19 89, 34 101, 56 111 L 61 105 C 40 96, 26 85, 26 72 Z" fill="url(#jawaraRedGloss)"/>
+            <path d="M 67 15 L 76 20 L 76 77 C 76 85, 68 91, 56 97 C 38 89, 27 79, 27 67 C 27 61, 30 56, 36 53 L 36 69 C 36 75, 44 80, 55 85 C 63 81, 67 77, 67 72 Z" fill="url(#jawaraMetalLight)"/>
+            <path d="M 39 51 C 39 48.5, 41.8 47, 44 48.3 L 65 60.5 C 67.2 61.8, 67.2 65.2, 65 66.5 L 44 78.7 C 41.8 80, 39 78.5, 39 76 Z" fill="url(#jawaraRedGloss)"/>
+          </svg>
+        </div>
+        <h1 class="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-violet-700 via-fuchsia-600 to-rose-600 bg-clip-text text-transparent">
+          Jawara.Creator 2026
+        </h1>
+        <p class="text-xs text-slate-500 font-medium">Masuk menggunakan akun tim kreatif Anda</p>
+      </div>
+
+      <form onsubmit="handleTeamLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Username Akun</label>
+          <input type="text" id="login-username" required placeholder="Masukkan username akun" class="w-full px-4 py-3 rounded-2xl text-sm border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-500">
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">PIN Akses</label>
+          <input type="password" id="login-pin" inputmode="numeric" required placeholder="Masukkan PIN akses" class="w-full px-4 py-3 rounded-2xl text-sm border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-500">
+        </div>
+
+        <p id="login-error" class="hidden text-xs font-bold text-rose-600 bg-rose-50 border border-rose-200 rounded-xl px-3 py-2 text-center"></p>
+
+        <button type="submit" id="login-submit-btn" class="w-full py-3.5 rounded-2xl text-sm font-extrabold text-white bg-gradient-to-r from-violet-600 via-fuchsia-600 to-indigo-600 shadow-lg shadow-violet-500/25 hover:opacity-95 transition-all">
+          Masuk ke Ruang Kerja
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Top App Header -->
+  <header class="pt-5 pb-2 px-4 sm:px-6 max-w-5xl w-full mx-auto">
+    <div class="flex items-center justify-center gap-2.5 mb-5">
+      <div class="w-10 h-10 rounded-xl bg-black p-0.5 shadow-md shadow-slate-900/25 flex items-center justify-center overflow-hidden border border-slate-800">
+        <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="jawaraHeaderLight" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="55%" stop-color="#e5e7eb"/>
+              <stop offset="100%" stop-color="#9ca3af"/>
+            </linearGradient>
+            <linearGradient id="jawaraHeaderSide" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#d1d5db"/>
+              <stop offset="55%" stop-color="#737373"/>
+              <stop offset="100%" stop-color="#404040"/>
+            </linearGradient>
+            <linearGradient id="jawaraHeaderRed" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ff3b30"/>
+              <stop offset="55%" stop-color="#dc2626"/>
+              <stop offset="100%" stop-color="#7f1d1d"/>
+            </linearGradient>
+          </defs>
+          <rect width="120" height="120" fill="#050505"/>
+          <rect x="20" y="29" width="11" height="11" rx="3" fill="url(#jawaraHeaderRed)"/>
+          <rect x="36" y="17" width="16" height="16" rx="3.5" fill="url(#jawaraHeaderLight)"/>
+          <rect x="33" y="42" width="11" height="11" rx="2.5" fill="url(#jawaraHeaderLight)"/>
+          <rect x="48" y="36" width="16" height="16" rx="3.5" fill="url(#jawaraHeaderLight)"/>
+          <path d="M 76 17 L 85 22 L 85 78 C 85 90, 74 98, 56 107 C 35 97, 21 86, 21 71 L 28 71 C 28 83, 40 92, 56 99 C 68 93, 76 87, 76 78 Z" fill="url(#jawaraHeaderSide)"/>
+          <path d="M 19 73 C 19 89, 34 101, 56 111 L 61 105 C 40 96, 26 85, 26 72 Z" fill="url(#jawaraHeaderRed)"/>
+          <path d="M 67 15 L 76 20 L 76 77 C 76 85, 68 91, 56 97 C 38 89, 27 79, 27 67 C 27 61, 30 56, 36 53 L 36 69 C 36 75, 44 80, 55 85 C 63 81, 67 77, 67 72 Z" fill="url(#jawaraHeaderLight)"/>
+          <path d="M 39 51 C 39 48.5, 41.8 47, 44 48.3 L 65 60.5 C 67.2 61.8, 67.2 65.2, 65 66.5 L 44 78.7 C 41.8 80, 39 78.5, 39 76 Z" fill="url(#jawaraHeaderRed)"/>
+        </svg>
+      </div>
+      <div class="flex items-baseline gap-1.5">
+        <span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-violet-700 via-fuchsia-600 to-rose-600 bg-clip-text text-transparent">Jawara.Creator</span>
+        <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-violet-100 text-violet-700">2026</span>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-between gap-3 mb-4">
+      <div>
+        <h1 id="user-greeting-name" class="text-xl sm:text-2xl font-extrabold text-slate-800 tracking-tight">Halo, Tim Kreatif ✨</h1>
+        <p id="user-greeting-role" class="text-xs font-medium text-slate-500 mt-0.5">Jawara Net &bull; Jawara Multimedia 2026</p>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button onclick="openReminderModal()" id="btn-reminder-bell" title="Pengingat Notifikasi Otomatis HP" class="relative w-10 h-10 rounded-2xl bg-white shadow-sm border border-slate-200/80 flex items-center justify-center text-amber-600 hover:bg-amber-50 transition-colors">
+          <i data-lucide="bell" class="w-5 h-5"></i>
+          <span id="reminder-active-dot" class="hidden absolute top-2 right-2 w-2.5 h-2.5 rounded-full bg-rose-500 ring-2 ring-white animate-pulse"></span>
+        </button>
+        <button onclick="triggerAppInstall()" id="btn-install-app" title="Instal Aplikasi di HP / Laptop" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 text-white text-xs font-extrabold shadow-sm hover:opacity-95 transition-all">
+          <i data-lucide="download" class="w-4 h-4"></i>
+          <span>Instal APL</span>
+        </button>
+        <button onclick="openTeamModal()" title="Kelola 6 Akun Tim" class="w-10 h-10 rounded-2xl bg-white shadow-sm border border-slate-200/80 flex items-center justify-center text-indigo-600 hover:bg-indigo-50 transition-colors">
+          <i data-lucide="users" class="w-5 h-5"></i>
+        </button>
+        <button onclick="openInstallGuideModal()" title="Panduan Instal HP & Laptop" class="w-10 h-10 rounded-2xl bg-white shadow-sm border border-slate-200/80 flex items-center justify-center text-violet-600 hover:bg-violet-50 transition-colors">
+          <i data-lucide="smartphone" class="w-5 h-5"></i>
+        </button>
+        <button onclick="handleTeamLogout()" title="Keluar Akun" class="w-10 h-10 rounded-2xl bg-rose-50 border border-rose-200/80 flex items-center justify-center text-rose-600 hover:bg-rose-100 transition-colors">
+          <i data-lucide="log-out" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <div onclick="jumpToUpcoming()" class="cursor-pointer rounded-2xl bg-gradient-to-r from-violet-50 via-fuchsia-50 to-amber-50 border border-violet-200/70 p-3.5 shadow-sm flex items-start gap-3 transition-all hover:shadow-md">
+      <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-violet-600 to-fuchsia-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+        <i data-lucide="bell-ring" class="w-4 h-4"></i>
+      </div>
+      <div class="flex-1 min-w-0">
+        <p class="text-xs font-extrabold text-violet-900">Agenda Produksi & Live Terdekat</p>
+        <p id="upcoming-banner-text" class="text-[11px] font-medium text-slate-600 mt-0.5 leading-relaxed line-clamp-2">
+          Memuat jadwal konten mingguan, jadwal post FYP, poster promosi bulanan, dan jadwal live streaming...
+        </p>
+      </div>
+      <i data-lucide="chevron-right" class="w-4 h-4 text-violet-400 shrink-0 self-center"></i>
+    </div>
+
+    <!-- NOTIFICATION BAR PENGINGAT OTOMATIS (HANYA DI HALAMAN MENU BERANDA) -->
+    <div id="app-notification-bar" class="hidden mt-3 rounded-2xl bg-slate-900 text-white px-3.5 py-2.5 shadow-md border border-slate-700/90 flex items-center justify-between gap-2.5">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="w-2.5 h-2.5 rounded-full bg-rose-500 animate-ping shrink-0"></span>
+        <div class="min-w-0">
+          <p id="notif-bar-title" class="text-[11px] font-extrabold text-amber-300 truncate"></p>
+          <p id="notif-bar-sub" class="text-[10px] text-slate-300 truncate"></p>
+        </div>
+      </div>
+      <button type="button" onclick="openReminderModal()" class="px-2.5 py-1 rounded-xl text-[10px] font-extrabold bg-white/10 hover:bg-white/20 text-white shrink-0">
+        Notif HP
+      </button>
+    </div>
+
+    <!-- KARTU PENGINGAT AKTIF PERSISTEN (HANYA DI HALAMAN MENU BERANDA) -->
+    <div id="sticky-reminder-banner" class="hidden mt-3 rounded-3xl bg-slate-900 text-white p-4 shadow-lg border border-slate-700/80 flex items-start gap-3.5">
+      <div class="w-10 h-10 rounded-2xl bg-black p-1 border border-slate-700 shrink-0 flex items-center justify-center">
+        <span class="w-3 h-3 rounded-full bg-rose-500 animate-ping"></span>
+      </div>
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/30">
+            📌 Pengingat Siaga Aktif
+          </span>
+          <span id="sticky-reminder-until" class="text-[10px] font-bold text-slate-400"></span>
+        </div>
+        <h3 id="sticky-reminder-title" class="text-xs sm:text-sm font-extrabold text-white mt-1"></h3>
+        <p id="sticky-reminder-body" class="text-[11px] text-slate-300 mt-0.5 leading-relaxed"></p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-5xl w-full mx-auto px-4 sm:px-6 space-y-6 mt-2">
+
+    <!-- HALAMAN BERANDA -->
+    <div id="home-view" class="space-y-6">
+      <section class="space-y-3">
+        <div class="flex items-center justify-between px-1">
+          <div>
+            <h2 class="text-sm sm:text-base font-extrabold text-slate-800 tracking-tight">Menu & Kategori Produksi</h2>
+            <p class="text-[11px] font-medium text-slate-500">Pilih ruang kerja konten, jadwal tayang, ide & siaran langsung</p>
+          </div>
+          <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold bg-violet-100/90 text-violet-700 border border-violet-200/70">
+            12 Menu Utama
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-3.5">
+          <button onclick="openCategoryPage('ALL')" id="tile-ALL" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-slate-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-violet-600 to-indigo-600 text-white flex items-center justify-center shadow-md shadow-indigo-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="layout-grid" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Semua Jadwal</span>
+              <span class="block text-[10px] font-semibold text-slate-400 truncate mt-0.5">Seluruh Agenda 2026</span>
+            </div>
+          </button>
+
+          <button onclick="openCategoryPage('Konten')" id="tile-Konten" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-slate-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 text-white flex items-center justify-center shadow-md shadow-cyan-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="clapperboard" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Konten Promo</span>
+              <span class="block text-[10px] font-semibold text-sky-600 truncate mt-0.5">Produksi Jum'at</span>
+            </div>
+          </button>
+
+          <button onclick="openCategoryPage('Post Konten')" id="tile-Post Konten" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-slate-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-indigo-500 to-purple-600 text-white flex items-center justify-center shadow-md shadow-indigo-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="send" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Post Konten</span>
+              <span class="block text-[10px] font-semibold text-indigo-600 truncate mt-0.5">Upload Sabtu FYP</span>
+            </div>
+          </button>
+
+          <button onclick="openIdeasPage()" id="tile-IdeKonten" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-amber-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-amber-400 via-orange-500 to-rose-500 text-white flex items-center justify-center shadow-md shadow-amber-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="lightbulb" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Ide Konten</span>
+              <span class="block text-[10px] font-semibold text-amber-600 truncate mt-0.5">Hook & Caption Siap</span>
+            </div>
+          </button>
+
+          <button onclick="openCategoryPage('Poster Promo')" id="tile-Poster Promo" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-slate-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-orange-500 to-amber-600 text-white flex items-center justify-center shadow-md shadow-orange-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="megaphone" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Poster Promo</span>
+              <span class="block text-[10px] font-semibold text-orange-600 truncate mt-0.5">12 Promo Bulanan</span>
+            </div>
+          </button>
+
+          <button onclick="openCategoryPage('Live Streaming')" id="tile-Live Streaming" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-slate-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white flex items-center justify-center shadow-md shadow-emerald-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="radio" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Live Stream</span>
+              <span class="block text-[10px] font-semibold text-emerald-600 truncate mt-0.5">Daarul Muttaqien</span>
+            </div>
+          </button>
+
+          <button onclick="openCategoryPage('Poster')" id="tile-Poster" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-slate-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-pink-500 to-rose-600 text-white flex items-center justify-center shadow-md shadow-rose-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="palette" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Hari Besar</span>
+              <span class="block text-[10px] font-semibold text-rose-600 truncate mt-0.5">23 Poster Ucapan</span>
+            </div>
+          </button>
+
+          <button onclick="openMyTasksPage()" id="tile-MyTasks" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-slate-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-600 text-white flex items-center justify-center shadow-md shadow-purple-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="user-check" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Tugas Saya</span>
+              <span class="block text-[10px] font-semibold text-violet-600 truncate mt-0.5">Agenda PIC Aktif</span>
+            </div>
+          </button>
+
+          <button onclick="openNotesPage()" id="tile-Notes" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-slate-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-amber-500 to-yellow-600 text-white flex items-center justify-center shadow-md shadow-amber-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="notebook-pen" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Catatan Tim</span>
+              <span class="block text-[10px] font-semibold text-amber-700 truncate mt-0.5">Info & Koordinasi</span>
+            </div>
+          </button>
+
+          <button onclick="openTutorialPage()" id="tile-TutorialApk" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-slate-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-teal-500 to-emerald-600 text-white flex items-center justify-center shadow-md shadow-teal-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="smartphone" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Tutorial APL</span>
+              <span class="block text-[10px] font-semibold text-teal-600 truncate mt-0.5">Pasang HP & Laptop</span>
+            </div>
+          </button>
+
+          <button onclick="openFormModal()" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-fuchsia-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-fuchsia-600 to-purple-700 text-white flex items-center justify-center shadow-md shadow-fuchsia-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="plus-square" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Buat Baru</span>
+              <span class="block text-[10px] font-semibold text-fuchsia-600 truncate mt-0.5">Tambah Agenda</span>
+            </div>
+          </button>
+
+          <button onclick="resetToDefault2026()" class="app-tile group relative overflow-hidden rounded-3xl p-3.5 sm:p-4 text-left shadow-sm border border-slate-200/80 flex items-center gap-3">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-sky-500 to-indigo-500 text-white flex items-center justify-center shadow-md shadow-sky-500/25 shrink-0 group-hover:scale-105 transition-transform">
+              <i data-lucide="refresh-cw" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="block text-xs sm:text-sm font-extrabold text-slate-800 truncate">Sync 2026</span>
+              <span class="block text-[10px] font-semibold text-sky-600 truncate mt-0.5">Muat Jadwal Sheets</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Ringkasan Statistik -->
+      <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div onclick="openCategoryPage('Post Konten')" class="cursor-pointer card-hover bg-white rounded-2xl p-4 shadow-sm border border-slate-100 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <div class="flex items-center gap-2">
+              <span class="w-8 h-8 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center">
+                <i data-lucide="video" class="w-4 h-4"></i>
+              </span>
+              <span class="text-xs font-bold text-slate-600">Konten & Post</span>
+            </div>
+            <span class="w-5 h-5 rounded-full bg-blue-600 text-white text-[10px] font-bold flex items-center justify-center">i</span>
+          </div>
+          <div>
+            <p id="stat-konten" class="text-2xl font-extrabold text-blue-600">0</p>
+            <p class="text-[11px] text-slate-400 font-medium mt-0.5">Promo Jum'at + Post Sabtu</p>
+          </div>
+        </div>
+
+        <div onclick="openCategoryPage('Live Streaming')" class="cursor-pointer card-hover bg-white rounded-2xl p-4 shadow-sm border border-slate-100 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <div class="flex items-center gap-2">
+              <span class="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                <i data-lucide="radio" class="w-4 h-4"></i>
+              </span>
+              <span class="text-xs font-bold text-slate-600">Live Multimedia</span>
+            </div>
+            <span class="w-5 h-5 rounded-full bg-emerald-600 text-white text-[10px] font-bold flex items-center justify-center">i</span>
+          </div>
+          <div>
+            <p id="stat-live" class="text-2xl font-extrabold text-emerald-600">0</p>
+            <p class="text-[11px] text-slate-400 font-medium mt-0.5">Jum'at & Kajian Shubuh</p>
+          </div>
+        </div>
+
+        <div onclick="openCategoryPage('Poster Promo')" class="cursor-pointer card-hover bg-white rounded-2xl p-4 shadow-sm border border-slate-100 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <div class="flex items-center gap-2">
+              <span class="w-8 h-8 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center">
+                <i data-lucide="palette" class="w-4 h-4"></i>
+              </span>
+              <span class="text-xs font-bold text-slate-600">Desain Poster</span>
+            </div>
+            <span class="w-5 h-5 rounded-full bg-rose-600 text-white text-[10px] font-bold flex items-center justify-center">i</span>
+          </div>
+          <div>
+            <p id="stat-poster" class="text-2xl font-extrabold text-rose-600">0</p>
+            <p class="text-[11px] text-slate-400 font-medium mt-0.5">12 Promo + 23 Hari Besar</p>
+          </div>
+        </div>
+
+        <div onclick="openCategoryPage('ALL')" class="cursor-pointer card-hover bg-white rounded-2xl p-4 shadow-sm border border-slate-100 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-2">
+            <div class="flex items-center gap-2">
+              <span class="w-8 h-8 rounded-xl bg-violet-50 text-violet-600 flex items-center justify-center">
+                <i data-lucide="calendar-check-2" class="w-4 h-4"></i>
+              </span>
+              <span class="text-xs font-bold text-slate-600">Total Agenda</span>
+            </div>
+            <span class="w-5 h-5 rounded-full bg-violet-600 text-white text-[10px] font-bold flex items-center justify-center">i</span>
+          </div>
+          <div>
+            <p id="stat-total" class="text-2xl font-extrabold text-violet-600">0</p>
+            <p class="text-[11px] text-slate-400 font-medium mt-0.5">Seluruh Jadwal 2026</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- HALAMAN DETAIL JADWAL -->
+    <div id="schedule-page-view" class="hidden space-y-4">
+      <!-- Header Kategori Modern dengan Aksen Gradien & Quick Switcher -->
+      <div class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-indigo-950 to-violet-950 rounded-3xl p-4 sm:p-6 shadow-xl border border-indigo-800/60 text-white space-y-4">
+        <div class="flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <button onclick="goBackHome()" class="w-11 h-11 rounded-2xl bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/15 text-white shadow-xs flex items-center justify-center transition-all shrink-0">
+              <i data-lucide="arrow-left" class="w-5 h-5"></i>
+            </button>
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <span id="page-category-badge" class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-violet-500/30 text-violet-200 border border-violet-400/30">Kategori</span>
+                <span id="page-result-count" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-white/10 text-slate-200">0 jadwal</span>
+              </div>
+              <h2 id="page-category-title" class="text-base sm:text-xl font-extrabold text-white leading-tight truncate mt-1">Semua Jadwal 2026</h2>
+              <p id="page-category-subtitle" class="text-xs font-medium text-indigo-200/85 truncate">Daftar lengkap jadwal produksi & naskah 2026</p>
+            </div>
+          </div>
+          <button onclick="openFormModal()" class="px-4 py-2.5 rounded-2xl text-xs font-extrabold text-slate-950 bg-gradient-to-r from-amber-300 via-yellow-300 to-amber-400 shadow-lg shadow-amber-500/20 hover:opacity-95 flex items-center gap-1.5 shrink-0">
+            <i data-lucide="plus" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">Tambah Jadwal</span>
+            <span class="sm:hidden">Baru</span>
+          </button>
+        </div>
+
+        <!-- Bar Pindah Kategori Cepat (Horizontal Scroll di HP) -->
+        <div class="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar" id="inner-category-pills">
+          <button type="button" onclick="openCategoryPage('ALL')" data-cat-pill="ALL" class="inner-cat-pill px-3.5 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all bg-white text-slate-900 shadow-sm">
+            ✨ Semua
+          </button>
+          <button type="button" onclick="openCategoryPage('Konten')" data-cat-pill="Konten" class="inner-cat-pill px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all bg-white/10 text-indigo-100 hover:bg-white/20">
+            🎬 Konten Promo
+          </button>
+          <button type="button" onclick="openCategoryPage('Post Konten')" data-cat-pill="Post Konten" class="inner-cat-pill px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all bg-white/10 text-indigo-100 hover:bg-white/20">
+            📲 Post Sabtu FYP
+          </button>
+          <button type="button" onclick="openCategoryPage('Poster Promo')" data-cat-pill="Poster Promo" class="inner-cat-pill px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all bg-white/10 text-indigo-100 hover:bg-white/20">
+            📣 Poster Promo
+          </button>
+          <button type="button" onclick="openCategoryPage('Live Streaming')" data-cat-pill="Live Streaming" class="inner-cat-pill px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all bg-white/10 text-indigo-100 hover:bg-white/20">
+            📡 Live Stream
+          </button>
+          <button type="button" onclick="openCategoryPage('Poster')" data-cat-pill="Poster" class="inner-cat-pill px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all bg-white/10 text-indigo-100 hover:bg-white/20">
+            🎨 Hari Besar
+          </button>
+        </div>
+      </div>
+
+      <section id="daftar-jadwal-section" class="bg-white/95 backdrop-blur-md rounded-3xl p-4 shadow-sm border border-slate-200/80 space-y-3.5">
+        <div id="status-progress-bar" class="grid grid-cols-3 gap-2.5 text-center">
+          <div class="p-2.5 rounded-2xl bg-slate-50/90 border border-slate-200/70">
+            <span class="block text-[10px] font-bold text-slate-500">💡 Ide / Konsep</span>
+            <span id="prog-ide" class="text-base font-extrabold text-slate-800 mt-0.5 block">0</span>
+          </div>
+          <div class="p-2.5 rounded-2xl bg-amber-50/90 border border-amber-200/70">
+            <span class="block text-[10px] font-bold text-amber-700">⚡ Persiapan</span>
+            <span id="prog-proses" class="text-base font-extrabold text-amber-800 mt-0.5 block">0</span>
+          </div>
+          <div class="p-2.5 rounded-2xl bg-emerald-50/90 border border-emerald-200/70">
+            <span class="block text-[10px] font-bold text-emerald-700">✅ Siap Tayang</span>
+            <span id="prog-siap" class="text-base font-extrabold text-emerald-800 mt-0.5 block">0</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 items-center justify-between">
+          <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+            <select id="filter-bulan" onchange="renderSchedules()" class="flex-1 sm:flex-none sm:w-44 px-3.5 py-2.5 rounded-2xl text-xs font-bold bg-slate-50 border border-slate-200 text-slate-700 focus:outline-none focus:ring-2 focus:ring-violet-500">
+              <option value="ALL">📅 Semua Bulan 2026</option>
+              <option value="01">Januari 2026</option>
+              <option value="02">Februari 2026</option>
+              <option value="03">Maret 2026</option>
+              <option value="04">April 2026</option>
+              <option value="05">Mei 2026</option>
+              <option value="06">Juni 2026</option>
+              <option value="07">Juli 2026</option>
+              <option value="08">Agustus 2026</option>
+              <option value="09">September 2026</option>
+              <option value="10">Oktober 2026</option>
+              <option value="11">November 2026</option>
+              <option value="12">Desember 2026</option>
+            </select>
+
+            <select id="filter-sublive" onchange="renderSchedules()" class="flex-1 sm:flex-none sm:w-48 px-3.5 py-2.5 rounded-2xl text-xs font-bold bg-slate-50 border border-slate-200 text-slate-700 focus:outline-none focus:ring-2 focus:ring-violet-500">
+              <option value="ALL">🎯 Semua Sub-Jenis</option>
+              <option value="JUMAT">🕌 Live Sholat Jum'at</option>
+              <option value="KAJIAN">📖 Live Kajian Shubuh</option>
+              <option value="PROMO_BULANAN">📣 Poster Promo Bulanan</option>
+            </select>
+          </div>
+
+          <div class="relative w-full sm:w-64">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3"></i>
+            <input type="text" id="search-input" oninput="renderSchedules()" placeholder="Cari jadwal, jam FYP, atau caption..." class="w-full pl-9 pr-3.5 py-2.5 rounded-2xl text-xs font-medium bg-slate-50 border border-slate-200 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-500">
+          </div>
+        </div>
+      </section>
+
+      <!-- Checklist Perlengkapan Live Streaming Jawara Multimedia -->
+      <section id="live-checklist-card" class="hidden bg-gradient-to-r from-emerald-50/90 via-teal-50/70 to-cyan-50/70 rounded-2xl p-4 border border-emerald-200/80 shadow-sm space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="w-7 h-7 rounded-xl bg-emerald-600 text-white flex items-center justify-center">
+              <i data-lucide="check-square" class="w-4 h-4"></i>
+            </span>
+            <div>
+              <h3 class="text-xs sm:text-sm font-extrabold text-emerald-950">Checklist Perlengkapan Live Streaming</h3>
+              <p class="text-[11px] text-emerald-800/80">Jawara Multimedia — Masjid Besar Daarul Muttaqien</p>
+            </div>
+          </div>
+          <span id="checklist-progress-label" class="text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-white text-emerald-700 border border-emerald-200">0/6 Siap</span>
+        </div>
+        <div id="live-checklist-items" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-xs"></div>
+      </section>
+
+      <section id="schedule-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></section>
+
+      <div id="empty-state" class="hidden bg-white rounded-3xl p-10 text-center border border-dashed border-violet-200">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-violet-50 flex items-center justify-center text-violet-600 mb-3">
+          <i data-lucide="calendar-off" class="w-7 h-7"></i>
+        </div>
+        <h3 class="text-base font-bold text-slate-800">Tidak ada jadwal di filter ini</h3>
+        <p class="text-xs text-slate-500 mt-1 max-w-sm mx-auto">Coba pilih bulan lain atau tekan tombol <b>Sync 2026</b> di beranda untuk memuat seluruh jadwal otomatis.</p>
+      </div>
+    </div>
+
+    <!-- HALAMAN KHUSUS TUGAS SAYA -->
+    <div id="my-tasks-page-view" class="hidden space-y-4">
+      <div class="bg-gradient-to-r from-white via-indigo-50/50 to-violet-50/50 rounded-3xl p-4 sm:p-5 shadow-sm border border-indigo-100 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3.5 min-w-0">
+          <button onclick="goBackHome()" class="w-11 h-11 rounded-2xl bg-white border border-indigo-200 text-indigo-700 hover:bg-indigo-600 hover:text-white flex items-center justify-center transition-all shrink-0">
+            <i data-lucide="arrow-left" class="w-5 h-5"></i>
+          </button>
+          <div class="min-w-0">
+            <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-700">Workspace Pribadi</span>
+            <h2 id="my-tasks-title" class="text-base sm:text-xl font-extrabold text-slate-800 leading-tight truncate mt-0.5">Tugas Saya</h2>
+            <p id="my-tasks-subtitle" class="text-xs font-medium text-slate-500 truncate">Daftar agenda yang menjadi tanggung jawab Anda</p>
+          </div>
+        </div>
+        <button onclick="openFormModal()" class="px-4 py-2.5 rounded-2xl text-xs font-extrabold text-white bg-gradient-to-r from-indigo-600 to-violet-600 shadow-md hover:opacity-95 flex items-center gap-1.5 shrink-0">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Tambah Tugas</span>
+        </button>
+      </div>
+
+      <section class="grid grid-cols-3 gap-2.5 text-center">
+        <div class="bg-white rounded-2xl p-3 border border-slate-100 shadow-sm">
+          <span class="block text-[10px] font-bold text-slate-500">Total Tugas Saya</span>
+          <span id="mytask-total" class="text-lg font-extrabold text-indigo-600">0</span>
+        </div>
+        <div class="bg-white rounded-2xl p-3 border border-slate-100 shadow-sm">
+          <span class="block text-[10px] font-bold text-amber-700">Dalam Proses</span>
+          <span id="mytask-proses" class="text-lg font-extrabold text-amber-600">0</span>
+        </div>
+        <div class="bg-white rounded-2xl p-3 border border-slate-100 shadow-sm">
+          <span class="block text-[10px] font-bold text-emerald-700">Siap Tayang / Live</span>
+          <span id="mytask-selesai" class="text-lg font-extrabold text-emerald-600">0</span>
+        </div>
+      </section>
+
+      <section id="my-tasks-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></section>
+
+      <div id="my-tasks-empty" class="hidden bg-white rounded-3xl p-10 text-center border border-dashed border-indigo-200">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-indigo-50 flex items-center justify-center text-indigo-600 mb-3">
+          <i data-lucide="inbox" class="w-7 h-7"></i>
+        </div>
+        <h3 class="text-base font-bold text-slate-800">Belum ada jadwal atas nama Anda</h3>
+        <p class="text-xs text-slate-500 mt-1 max-w-sm mx-auto">Anda bisa membuat jadwal baru atau mengubah kolom <b>PIC</b> pada jadwal yang sudah ada menjadi nama Anda.</p>
+      </div>
+    </div>
+
+    <!-- HALAMAN KHUSUS CATATAN SINGKAT TIM -->
+    <div id="notes-page-view" class="hidden space-y-4">
+      <div class="bg-gradient-to-r from-white via-amber-50/50 to-orange-50/50 rounded-3xl p-4 sm:p-5 shadow-sm border border-amber-100 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3.5 min-w-0">
+          <button onclick="goBackHome()" class="w-11 h-11 rounded-2xl bg-white border border-amber-200 text-amber-700 hover:bg-amber-600 hover:text-white flex items-center justify-center transition-all shrink-0">
+            <i data-lucide="arrow-left" class="w-5 h-5"></i>
+          </button>
+          <div class="min-w-0">
+            <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">Papan Koordinasi</span>
+            <h2 class="text-base sm:text-xl font-extrabold text-slate-800 leading-tight truncate mt-0.5">Catatan Singkat Tim</h2>
+            <p class="text-xs font-medium text-slate-500 truncate">Titipan info alat, link aset, dan catatan harian Jawara Creator</p>
+          </div>
+        </div>
+        <span id="notes-count-badge" class="px-3 py-1.5 rounded-2xl text-xs font-extrabold bg-amber-100 text-amber-800 shrink-0">0 Catatan</span>
+      </div>
+
+      <section class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-100 shadow-sm space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="sm:col-span-2">
+            <label class="block text-[11px] font-bold text-slate-600 mb-1">Judul Catatan</label>
+            <input type="text" id="note-title-input" placeholder="Contoh: Persiapan Live Jum'at Daarul Muttaqien / Link Folder Poster..." class="w-full px-3.5 py-2.5 rounded-xl text-xs border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-600 mb-1">Label</label>
+            <select id="note-tag-input" class="w-full px-3.5 py-2.5 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 text-slate-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500">
+              <option value="Koordinasi Tim">👥 Koordinasi Tim</option>
+              <option value="Perlengkapan Live">📡 Perlengkapan Live</option>
+              <option value="Aset & Desain">🎨 Aset & Desain</option>
+              <option value="Pengingat">⏰ Pengingat</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-[11px] font-bold text-slate-600 mb-1">Isi Catatan</label>
+          <textarea id="note-body-input" rows="3" placeholder="Tulis detail catatan, jam kumpul, cek alat, atau link penting di sini..." class="w-full px-3.5 py-2.5 rounded-xl text-xs border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+        </div>
+
+        <div class="flex justify-end">
+          <button type="button" onclick="addTeamNote()" class="px-5 py-2.5 rounded-2xl text-xs font-extrabold text-white bg-gradient-to-r from-amber-500 to-orange-600 shadow-md hover:opacity-95 flex items-center gap-1.5">
+            <i data-lucide="plus-circle" class="w-4 h-4"></i>
+            <span>Simpan Catatan</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="notes-list-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></section>
+
+      <div id="notes-empty-state" class="hidden bg-white rounded-3xl p-10 text-center border border-dashed border-amber-200">
+        <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-50 flex items-center justify-center text-amber-600 mb-3">
+          <i data-lucide="sticky-note" class="w-7 h-7"></i>
+        </div>
+        <h3 class="text-base font-bold text-slate-800">Belum ada catatan singkat</h3>
+        <p class="text-xs text-slate-500 mt-1 max-w-sm mx-auto">Tambahkan catatan koordinasi tim, cek alat live, atau link desain melalui form di atas.</p>
+      </div>
+    </div>
+
+    <!-- HALAMAN KHUSUS BANK IDE KONTEN -->
+    <div id="ideas-page-view" class="hidden space-y-4">
+      <div class="bg-gradient-to-r from-white via-amber-50/70 to-yellow-50/70 rounded-3xl p-4 sm:p-5 shadow-sm border border-amber-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-3.5 min-w-0">
+          <button onclick="goBackHome()" class="w-11 h-11 rounded-2xl bg-white border border-amber-200 text-amber-700 hover:bg-amber-500 hover:text-white flex items-center justify-center transition-all shrink-0">
+            <i data-lucide="arrow-left" class="w-5 h-5"></i>
+          </button>
+          <div class="min-w-0">
+            <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">Creative Idea Bank</span>
+            <h2 class="text-base sm:text-xl font-extrabold text-slate-800 leading-tight truncate mt-0.5">Ide Konten Jawara Net & Multimedia</h2>
+            <p class="text-xs font-medium text-slate-500 truncate">Produksi setiap hari Jum'at &bull; Post Konten setiap hari Sabtu (Jam FYP)</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span id="ideas-count-badge" class="px-3 py-1.5 rounded-2xl text-xs font-extrabold bg-amber-100 text-amber-900">0 Ide</span>
+          <button onclick="openFormModal()" class="px-4 py-2 rounded-2xl text-xs font-extrabold text-white bg-gradient-to-r from-amber-500 to-orange-600 shadow-sm hover:opacity-95 flex items-center gap-1.5">
+            <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+            <span>Jadikan Jadwal</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="bg-white rounded-2xl p-3.5 shadow-sm border border-slate-100 flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center justify-between">
+        <div class="flex flex-wrap items-center gap-1.5" id="idea-filter-pills">
+          <button type="button" onclick="setIdeaFilter('ALL')" data-idea-filter="ALL" class="idea-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-amber-500 text-white shadow-xs">Semua Ide</button>
+          <button type="button" onclick="setIdeaFilter('Promo & Sales')" data-idea-filter="Promo & Sales" class="idea-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 hover:bg-amber-50">Promo & Sales</button>
+          <button type="button" onclick="setIdeaFilter('Edukasi WiFi')" data-idea-filter="Edukasi WiFi" class="idea-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 hover:bg-amber-50">Edukasi WiFi</button>
+          <button type="button" onclick="setIdeaFilter('Multimedia & Masjid')" data-idea-filter="Multimedia & Masjid" class="idea-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 hover:bg-amber-50">Multimedia & Masjid</button>
+          <button type="button" onclick="setIdeaFilter('Relatable & UMKM')" data-idea-filter="Relatable & UMKM" class="idea-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 hover:bg-amber-50">Relatable & UMKM</button>
+        </div>
+        <div class="relative w-full sm:w-56">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-2.5"></i>
+          <input type="text" id="idea-search-input" oninput="renderIdeasPage()" placeholder="Cari ide konten..." class="w-full pl-9 pr-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-amber-500">
+        </div>
+      </section>
+
+      <section id="ideas-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></section>
+    </div>
+
+    <!-- HALAMAN TUTORIAL MENJADI APLIKASI (APL / WEB APP HP) -->
+    <div id="tutorial-page-view" class="hidden space-y-4">
+      <div class="bg-gradient-to-r from-white via-emerald-50/50 to-teal-50/50 rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-100 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3.5 min-w-0">
+          <button onclick="goBackHome()" class="w-11 h-11 rounded-2xl bg-white border border-emerald-200 text-emerald-700 hover:bg-emerald-600 hover:text-white flex items-center justify-center transition-all shrink-0">
+            <i data-lucide="arrow-left" class="w-5 h-5"></i>
+          </button>
+          <div class="min-w-0">
+            <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700">Panduan Instalasi</span>
+            <h2 class="text-base sm:text-xl font-extrabold text-slate-800 leading-tight truncate mt-0.5">Tutorial Menjadi Aplikasi di HP & Laptop</h2>
+            <p class="text-xs font-medium text-slate-500 truncate">Langkah mudah pasang Jawara Creator di HP Android, iPhone & Laptop</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-700 leading-relaxed">
+        <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm space-y-2.5">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-extrabold">1</span>
+            <h3 class="text-sm font-extrabold text-slate-800">Pasang di HP Android (Chrome)</h3>
+          </div>
+          <ol class="list-decimal list-inside space-y-1.5 text-slate-600">
+            <li>Buka link aplikasi di browser <b>Chrome</b>.</li>
+            <li>Ketuk ikon <b>titik tiga (`⋮`)</b> di pojok kanan atas.</li>
+            <li>Pilih <b>Tambahkan ke layar utama</b> atau <b>Instal aplikasi</b>.</li>
+            <li>Konfirmasi dengan mengetuk <b>Tambah / Instal</b>.</li>
+          </ol>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm space-y-2.5">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center font-extrabold">2</span>
+            <h3 class="text-sm font-extrabold text-slate-800">Pasang di iPhone / iPad (Safari)</h3>
+          </div>
+          <ol class="list-decimal list-inside space-y-1.5 text-slate-600">
+            <li>Buka alamat aplikasi di browser <b>Safari</b>.</li>
+            <li>Ketuk tombol <b>Bagikan (Share)</b> di bagian bawah layar.</li>
+            <li>Gulir ke bawah lalu pilih <b>Tambah ke Layar Utama (Add to Home Screen)</b>.</li>
+            <li>Ketuk <b>Tambah</b> di pojok kanan atas.</li>
+          </ol>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm space-y-2.5">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-violet-100 text-violet-700 flex items-center justify-center font-extrabold">3</span>
+            <h3 class="text-sm font-extrabold text-slate-800">Pasang di Laptop (Chrome / Edge)</h3>
+          </div>
+          <p class="text-slate-600">
+            Buka aplikasi di <b>Google Chrome</b> atau <b>Microsoft Edge</b> pada laptop, lalu klik tombol <b>Instal APL</b> di header atau ikon instal di address bar agar berjalan sebagai jendela aplikasi terpisah.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm space-y-2.5">
+          <div class="flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center font-extrabold">4</span>
+            <h3 class="text-sm font-extrabold text-slate-800">Setelah Update Kode di Apps Script</h3>
+          </div>
+          <p class="text-slate-600">
+            Setiap kali ada pembaruan kode, klik <b>Deploy &rarr; Kelola deployment &rarr; Edit &rarr; Versi baru &rarr; Deploy</b>, lalu buka ulang aplikasi dan tekan <b>Sync 2026</b> bila diperlukan.
+          </p>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Bottom Navigation Bar -->
+  <nav class="fixed bottom-0 inset-x-0 z-30 bg-white/90 backdrop-blur-xl border-t border-slate-200/70 px-2.5 py-2 md:hidden shadow-[0_-8px_28px_rgba(15,23,42,0.06)]">
+    <div class="max-w-md mx-auto grid grid-cols-5 gap-1.5">
+      <button onclick="goBackHome()" id="nav-HOME" class="bottom-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-2xl bg-gradient-to-tr from-violet-600 via-fuchsia-600 to-indigo-600 text-white shadow-md shadow-violet-500/25">
+        <i data-lucide="home" class="w-4 h-4"></i>
+        <span class="text-[10px] font-bold mt-0.5">Beranda</span>
+      </button>
+
+      <button onclick="openCategoryPage('Post Konten')" id="nav-Post Konten" class="bottom-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-2xl text-slate-500 hover:bg-slate-100/80">
+        <i data-lucide="send" class="w-4 h-4"></i>
+        <span class="text-[10px] font-bold mt-0.5">Post FYP</span>
+      </button>
+
+      <button onclick="openCategoryPage('Konten')" id="nav-Konten" class="bottom-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-2xl text-slate-500 hover:bg-slate-100/80">
+        <i data-lucide="clapperboard" class="w-4 h-4"></i>
+        <span class="text-[10px] font-bold mt-0.5">Promo</span>
+      </button>
+
+      <button onclick="openCategoryPage('Live Streaming')" id="nav-Live Streaming" class="bottom-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-2xl text-slate-500 hover:bg-slate-100/80">
+        <i data-lucide="radio" class="w-4 h-4"></i>
+        <span class="text-[10px] font-bold mt-0.5">Live</span>
+      </button>
+
+      <button onclick="openFormModal()" class="bottom-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-2xl text-slate-500 hover:bg-slate-100/80">
+        <i data-lucide="plus-circle" class="w-4 h-4"></i>
+        <span class="text-[10px] font-bold mt-0.5">Tambah</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-5 right-5 z-50 transform -translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl flex items-center gap-3 border border-slate-700">
+      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span id="toast-message" class="text-xs font-semibold">Berhasil disimpan!</span>
+    </div>
+  </div>
+
+  <!-- MODAL PANDUAN PASANG SEBAGAI APLIKASI -->
+  <div id="install-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-violet-100">
+      <div class="px-6 py-4 bg-gradient-to-r from-violet-600 via-fuchsia-600 to-indigo-600 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="smartphone" class="w-5 h-5"></i>
+          <h2 class="font-bold text-base">Pasang Jawara Creator di HP & Laptop</h2>
+        </div>
+        <button onclick="closeInstallGuideModal()" class="p-1 rounded-lg hover:bg-white/20">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-4 text-xs text-slate-700 leading-relaxed">
+        <div class="p-3.5 rounded-2xl bg-violet-50 border border-violet-200 space-y-1.5">
+          <p class="font-bold text-violet-900 text-sm">📱 HP & 💻 Laptop</p>
+          <ol class="list-decimal list-inside space-y-1">
+            <li>Di <b>HP Android / iPhone</b>, buka di Chrome/Safari lalu pilih <b>Tambahkan ke layar utama</b> atau <b>Instal aplikasi</b>.</li>
+            <li>Di <b>Laptop</b>, klik tombol <b>Instal APL</b> atau ikon instal di browser Chrome/Edge.</li>
+            <li>Untuk paket installer APK/Desktop terpisah, gunakan <b>PWABuilder</b> setelah halaman dihosting di URL HTTPS.</li>
+          </ol>
+        </div>
+        <div class="flex justify-end">
+          <button onclick="closeInstallGuideModal()" class="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-violet-600 to-fuchsia-600">
+            Siap, Mengerti
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL TAMBAH / EDIT JADWAL -->
+  <div id="form-modal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-violet-100">
+      <div class="px-6 py-4 bg-gradient-to-r from-violet-600 via-fuchsia-600 to-rose-500 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="sparkles" class="w-5 h-5"></i>
+          <h2 id="modal-title" class="font-bold text-base">Tambah Jadwal Penting 2026</h2>
+        </div>
+        <button onclick="closeFormModal()" class="p-1 rounded-lg hover:bg-white/20 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="schedule-form" onsubmit="handleSaveSchedule(event)" class="p-6 space-y-4 max-h-[82vh] overflow-y-auto">
+        <input type="hidden" id="edit-id">
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Judul Agenda / Konten / Live *</label>
+          <input type="text" id="input-judul" required placeholder="Contoh: Post Konten Tips WiFi / Live Sholat Jum'at" class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-violet-500">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Kategori Tugas *</label>
+            <select id="input-kategori" required class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-violet-500">
+              <option value="Konten">🎬 Konten Promo (Jum'at)</option>
+              <option value="Post Konten">📲 Jadwal Post Konten (Sabtu - Jam FYP)</option>
+              <option value="Poster Promo">📣 Poster Promo Jawara Net</option>
+              <option value="Live Streaming">📡 Live Streaming Multimedia</option>
+              <option value="Poster">🎨 Poster Hari Besar</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Tanggal Tayang / Live (2026) *</label>
+            <input type="date" id="input-tanggal" min="2026-01-01" max="2026-12-31" required class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-violet-500">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Platform / Jam FYP</label>
+            <input type="text" id="input-platform" placeholder="TikTok, IG Reels (Jam FYP 19.30 WIB)..." class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-violet-500">
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Tingkat Kepentingan</label>
+            <select id="input-prioritas" class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-violet-500">
+              <option value="Sangat Penting">🔥 Sangat Penting (Utama)</option>
+              <option value="Penting">⭐ Penting</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Status Pengerjaan</label>
+            <select id="input-status" class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-violet-500">
+              <option value="Ide / Konsep">💡 Ide / Konsep</option>
+              <option value="Persiapan Alat / Desain">⚡ Persiapan Alat / Desain</option>
+              <option value="Siap Tayang / Live">✅ Siap Tayang / Live</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Penanggung Jawab (PIC)</label>
+            <input type="text" id="input-pic" placeholder="Nama anggota tim..." class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-violet-500">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Catatan Singkat (Jam FYP / Lokasi)</label>
+          <input type="text" id="input-catatan" placeholder="Contoh: Jam FYP 19.30 WIB / Masjid Besar Daarul Muttaqien..." class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-violet-500">
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Link Aset (Canva / Google Drive / YouTube)</label>
+          <input type="url" id="input-link-aset" placeholder="https://canva.com/... atau https://drive.google.com/..." class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-violet-500">
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Naskah / Caption TikTok & Hashtag / Rundown Live</label>
+          <textarea id="input-naskah" rows="4" placeholder="Tulis caption TikTok, hashtag FYP, naskah video, atau rundown live streaming di sini..." class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-violet-500"></textarea>
+        </div>
+
+        <div class="pt-3 flex items-center justify-end gap-2 border-t border-slate-100">
+          <button type="button" onclick="closeFormModal()" class="px-4 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100">
+            Batal
+          </button>
+          <button type="submit" class="px-6 py-2.5 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:opacity-95 shadow-md">
+            Simpan Jadwal
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL BACA / SALIN NASKAH & RUNDOWN -->
+  <div id="script-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl border border-violet-100 flex flex-col max-h-[88vh]">
+      <div class="px-6 py-4 bg-gradient-to-r from-violet-600 via-indigo-600 to-blue-600 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2 pr-4">
+          <i data-lucide="file-text" class="w-5 h-5 shrink-0"></i>
+          <h2 id="script-modal-title" class="font-bold text-sm sm:text-base line-clamp-1">Detail Naskah / Caption TikTok</h2>
+        </div>
+        <button onclick="closeScriptModal()" class="p-1 rounded-lg hover:bg-white/20 shrink-0">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span id="script-modal-date" class="font-bold text-violet-700 bg-violet-50 px-3 py-1 rounded-lg"></span>
+          <span id="script-modal-platform" class="font-semibold text-slate-600 bg-slate-100 px-3 py-1 rounded-lg"></span>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-4">
+          <pre id="script-modal-body" class="whitespace-pre-wrap font-sans text-sm text-slate-800 leading-relaxed"></pre>
+        </div>
+
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button onclick="closeScriptModal()" class="px-4 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100">
+            Tutup
+          </button>
+          <button onclick="copyWaReminderText()" class="px-4 py-2.5 rounded-xl text-xs font-bold text-emerald-800 bg-emerald-100 hover:bg-emerald-200 flex items-center gap-1.5">
+            <i data-lucide="share-2" class="w-4 h-4"></i>
+            <span>Salin Info WA Tim</span>
+          </button>
+          <button onclick="copyScriptText()" class="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-violet-600 to-indigo-600 hover:opacity-95 flex items-center gap-1.5 shadow-md">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span>Salin Teks</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL KELOLA 6 AKUN TIM KREATIF -->
+  <div id="team-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-violet-100 flex flex-col max-h-[88vh]">
+      <div class="px-6 py-4 bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="users" class="w-5 h-5"></i>
+          <h2 class="font-bold text-base">Pengaturan 6 Akun Anggota Tim</h2>
+        </div>
+        <button onclick="closeTeamModal()" class="p-1 rounded-lg hover:bg-white/20">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-3">
+        <p class="text-xs text-slate-500">Ubah nama asli, username, divisi, atau PIN masing-masing dari ke-6 anggota tim di bawah ini lalu klik <b>Simpan Perubahan</b>.</p>
+        <div id="team-accounts-list" class="space-y-3"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PENGINGAT NOTIFIKASI PERSISTEN (LOCK SCREEN HP) -->
+  <div id="reminder-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-amber-100">
+      <div class="px-6 py-4 bg-gradient-to-r from-slate-900 via-indigo-950 to-violet-950 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="bell-ring" class="w-5 h-5 text-amber-400"></i>
+          <h2 class="font-bold text-base">Notifikasi Pengingat Siaga HP</h2>
+        </div>
+        <button onclick="closeReminderModal()" class="p-1 rounded-lg hover:bg-white/20">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-4 text-xs text-slate-700 leading-relaxed">
+        <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200 space-y-2">
+          <p class="font-extrabold text-amber-950">⏰ Jadwal Muncul & Hilang Otomatis:</p>
+          <ul class="space-y-1.5 text-amber-900">
+            <li>• <b>Kajian Shubuh Selasa:</b> Muncul mulai <b>Senin</b> &rarr; hilang otomatis <b>Selasa jam 05.00 pagi</b>.</li>
+            <li>• <b>Kajian Shubuh Kamis:</b> Muncul mulai <b>Rabu</b> &rarr; hilang otomatis <b>Kamis jam 05.00 pagi</b>.</li>
+            <li>• <b>Live Jum'at & Konten Promo:</b> Muncul mulai <b>Kamis</b> (setelah jam 05.00) &rarr; hilang otomatis <b>Jum'at jam 14.00 (2 siang)</b>.</li>
+          </ul>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-extrabold text-slate-800">Status Izin Notifikasi HP:</span>
+            <span id="notif-permission-badge" class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-slate-200 text-slate-700">Mengecek...</span>
+          </div>
+          <p class="text-[11px] text-slate-500">
+            Aktifkan izin notifikasi agar muncul di layar kunci HP seperti notifikasi siaga JAWARA (`requireInteraction` + `renotify` jika digeser sebelum waktunya selesai).
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-end gap-2 pt-2">
+          <button type="button" onclick="sendTestStickyNotification()" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-800 hover:bg-slate-200">
+            Tes Munculkan Sekarang
+          </button>
+          <button type="button" onclick="enableStickyNotifications()" class="px-5 py-2.5 rounded-xl text-xs font-extrabold text-white bg-gradient-to-r from-violet-600 to-indigo-600 shadow-md hover:opacity-95">
+            Aktifkan Notifikasi HP
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Logic -->
+  <script>
+    const isGasEnvironment = typeof google !== 'undefined' && google.script && google.script.run;
+
+    const defaultSixAccounts = [
+      { id: 'usr-1', username: 'ubed', pin: '1020', nama: 'Ubed', divisi: 'Koordinator Kreatif' },
+      { id: 'usr-2', username: 'arjuna', pin: '2030', nama: 'Arjuna', divisi: 'Konten & Reels' },
+      { id: 'usr-3', username: 'ekodwikris', pin: '3040', nama: 'Eko Dwi Kris', divisi: 'Desain Poster' },
+      { id: 'usr-4', username: 'nanda', pin: '4050', nama: 'Nanda', divisi: 'Jawara Multimedia' },
+      { id: 'usr-5', username: 'isma', pin: '5060', nama: 'Isma', divisi: 'Jawara Multimedia' },
+      { id: 'usr-6', username: 'claudia', pin: '6070', nama: 'Claudia', divisi: 'Sosmed & Promo' }
+    ];
+
+    let currentUser = null;
+    let teamAccounts = [];
+    let deferredInstallPrompt = null;
+
+    function initPwaManifest() {
+      try {
+        const svgIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="28" fill="#050505"/><rect x="20" y="29" width="11" height="11" rx="3" fill="#dc2626"/><rect x="36" y="17" width="16" height="16" rx="3.5" fill="#f3f4f6"/><rect x="33" y="42" width="11" height="11" rx="2.5" fill="#e5e7eb"/><rect x="48" y="36" width="16" height="16" rx="3.5" fill="#f3f4f6"/><path d="M 76 17 L 85 22 L 85 78 C 85 90, 74 98, 56 107 C 35 97, 21 86, 21 71 L 28 71 C 28 83, 40 92, 56 99 C 68 93, 76 87, 76 78 Z" fill="#6b7280"/><path d="M 19 73 C 19 89, 34 101, 56 111 L 61 105 C 40 96, 26 85, 26 72 Z" fill="#dc2626"/><path d="M 67 15 L 76 20 L 76 77 C 76 85, 68 91, 56 97 C 38 89, 27 79, 27 67 C 27 61, 30 56, 36 53 L 36 69 C 36 75, 44 80, 55 85 C 63 81, 67 77, 67 72 Z" fill="#ffffff"/><path d="M 39 51 C 39 48.5, 41.8 47, 44 48.3 L 65 60.5 C 67.2 61.8, 67.2 65.2, 65 66.5 L 44 78.7 C 41.8 80, 39 78.5, 39 76 Z" fill="#dc2626"/></svg>`;
+        const iconDataUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgIcon);
+        const manifestObj = {
+          id: './?jawara-creator-2026',
+          name: 'Jawara Creator 2026',
+          short_name: 'Jawara Creator',
+          description: 'Aplikasi Jadwal Konten, Post FYP, Poster & Live Streaming Jawara Net & Multimedia',
+          start_url: window.location.href,
+          scope: './',
+          display: 'standalone',
+          orientation: 'portrait-primary',
+          background_color: '#f4f6fb',
+          theme_color: '#6d28d9',
+          icons: [
+            { src: iconDataUrl, sizes: '192x192', type: 'image/svg+xml', purpose: 'any' },
+            { src: iconDataUrl, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
+          ]
+        };
+        const manifestBlob = new Blob([JSON.stringify(manifestObj)], { type: 'application/json' });
+        const manifestEl = document.getElementById('pwa-manifest');
+        if (manifestEl) manifestEl.href = URL.createObjectURL(manifestBlob);
+
+        if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+          const swCode = `
+            self.addEventListener('install', () => self.skipWaiting());
+            self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
+            self.addEventListener('fetch', (event) => {
+              if (event.request.method !== 'GET') return;
+              event.respondWith(fetch(event.request).catch(() => caches.match(event.request)));
+            });
+            self.addEventListener('notificationclose', (event) => {
+              const data = event.notification && event.notification.data;
+              if (data && data.persistent && Date.now() < data.expiresAt) {
+                event.waitUntil(
+                  self.registration.showNotification(event.notification.title, {
+                    body: event.notification.body,
+                    icon: event.notification.icon,
+                    badge: event.notification.badge,
+                    tag: event.notification.tag,
+                    requireInteraction: true,
+                    renotify: true,
+                    silent: true,
+                    data: data
+                  })
+                );
+              }
+            });
+            self.addEventListener('notificationclick', (event) => {
+              event.notification.close();
+              event.waitUntil(
+                self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clientsArr) => {
+                  if (clientsArr.length > 0) return clientsArr[0].focus();
+                  return self.clients.openWindow('./');
+                })
+              );
+            });
+          `;
+          const swBlob = new Blob([swCode], { type: 'application/javascript' });
+          navigator.serviceWorker.register(URL.createObjectURL(swBlob)).catch(() => {});
+        }
+      } catch (err) {
+        console.warn('PWA setup skip:', err);
+      }
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      const btn = document.getElementById('btn-install-app');
+      if (btn) btn.classList.remove('hidden');
+    });
+
+    window.addEventListener('appinstalled', () => {
+      deferredInstallPrompt = null;
+      const btn = document.getElementById('btn-install-app');
+      if (btn) btn.classList.add('hidden');
+      showToast('Jawara Creator berhasil diinstal ke perangkat!');
+    });
+
+    function triggerAppInstall() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        deferredInstallPrompt.userChoice.then(() => {
+          deferredInstallPrompt = null;
+        });
+      } else {
+        openInstallGuideModal();
+      }
+    }
+
+    function generateJawaraNet2026Data() {
+      const items = [];
+
+      const hariBesar2026 = [
+        { tanggal: '2026-01-01', judul: 'Poster Tahun Baru Masehi 2026', catatan: 'Ucapan Tahun Baru & Semangat Koneksi Cepat Jawara Net' },
+        { tanggal: '2026-01-16', judul: 'Poster Isra Mikraj Nabi Muhammad SAW 1447 H', catatan: 'Desain islami elegan + ucapan dari keluarga besar Jawara Net' },
+        { tanggal: '2026-02-17', judul: 'Poster Tahun Baru Imlek 2577 Kongzili', catatan: 'Tema merah emas meriah + promo pasang baru Imlek Jawara Net' },
+        { tanggal: '2026-03-19', judul: 'Poster Hari Suci Nyepi Tahun Baru Saka 1948', catatan: 'Ucapan selamat memperingati Hari Raya Nyepi' },
+        { tanggal: '2026-03-20', judul: 'Poster Hari Raya Idul Fitri 1447 H', catatan: 'Poster utama Lebaran, info layanan teknis siaga libur Lebaran' },
+        { tanggal: '2026-04-03', judul: 'Poster Wafat Isa Almasih / Jumat Agung', catatan: 'Ucapan penuh damai dari Jawara Net' },
+        { tanggal: '2026-04-21', judul: 'Poster Hari Kartini 2026', catatan: 'Apresiasi perempuan tangguh & digitalisasi UMKM bersama Jawara Net' },
+        { tanggal: '2026-05-01', judul: 'Poster Hari Buruh Internasional (May Day)', catatan: 'Semangat produktivitas kerja didukung internet stabil Jawara Net' },
+        { tanggal: '2026-05-02', judul: 'Poster Hari Pendidikan Nasional (Hardiknas)', catatan: 'Dukung belajar online tanpa buffering untuk pelajar' },
+        { tanggal: '2026-05-27', judul: 'Poster Hari Raya Idul Adha 1447 H', catatan: 'Ucapan Selamat Hari Raya Kurban dari Jawara Net' },
+        { tanggal: '2026-05-31', judul: 'Poster Hari Raya Waisak 2570 BE', catatan: 'Ucapan selamat Hari Tri Suci Waisak' },
+        { tanggal: '2026-06-01', judul: 'Poster Hari Lahir Pancasila', catatan: 'Desain nasionalis modern untuk feed Jawara Net' },
+        { tanggal: '2026-06-16', judul: 'Poster Tahun Baru Islam 1 Muharram 1448 H', catatan: 'Ucapan Tahun Baru Hijriah penuh berkah' },
+        { tanggal: '2026-07-23', judul: 'Poster Hari Anak Nasional 2026', catatan: 'Edukasi internet sehat & aman untuk anak bersama Jawara Net' },
+        { tanggal: '2026-08-17', judul: 'Poster HUT Kemerdekaan RI ke-81', catatan: 'Poster spesial 17 Agustus + Promo Merdeka WiFi Jawara Net' },
+        { tanggal: '2026-08-25', judul: 'Poster Maulid Nabi Muhammad SAW 1448 H', catatan: 'Desain kaligrafi modern ucapan Maulid Nabi' },
+        { tanggal: '2026-09-04', judul: 'Poster Hari Pelanggan Nasional (Harpelnas)', catatan: 'Apresiasi & giveaway spesial untuk pelanggan setia Jawara Net' },
+        { tanggal: '2026-10-01', judul: 'Poster Hari Kesaktian Pancasila', catatan: 'Desain tegas & elegan untuk sosial media Jawara Net' },
+        { tanggal: '2026-10-28', judul: 'Poster Hari Sumpah Pemuda ke-98', catatan: 'Semangat kreator muda berkarya tanpa batas kuota' },
+        { tanggal: '2026-11-10', judul: 'Poster Hari Pahlawan 2026', catatan: 'Mengenang jasa pahlawan bangsa - Jawara Net' },
+        { tanggal: '2026-12-22', judul: 'Poster Hari Ibu Nasional 2026', catatan: 'Ucapan hangat penuh kasih untuk para Ibu hebat' },
+        { tanggal: '2026-12-25', judul: 'Poster Hari Raya Natal 2026', catatan: 'Ucapan Selamat Natal & Damai Sejahtera dari Jawara Net' },
+        { tanggal: '2026-12-31', judul: 'Poster Kaleidoskop & Malam Tahun Baru 2027', catatan: 'Kilas balik perjalanan Jawara Net sepanjang tahun 2026' }
+      ];
+
+      hariBesar2026.forEach((hb, idx) => {
+        items.push({
+          id: `poster-hb-${idx + 1}`,
+          judul: hb.judul,
+          kategori: 'Poster',
+          tanggal: hb.tanggal,
+          platform: 'Feed IG, FB & Status WA Jawara Net',
+          prioritas: 'Sangat Penting',
+          status: 'Ide / Konsep',
+          pic: 'Ubed',
+          linkAset: '',
+          catatan: hb.catatan,
+          naskah: `🎨 KONSEP TEKS POSTER HARI BESAR:\n• Headline: ${hb.judul.replace('Poster ', '')}\n• Sub-headline: ${hb.catatan}\n• Elemen Wajib: Logo Jawara Net + Nomor WA Admin + Tagline "Internet Cepat, Stabil, Tanpa Ribet!"`
+        });
+      });
+
+      const promoBulanan = [
+        { bulan: '01', judul: 'Poster Promo Awal Tahun: Pasang WiFi Jawara Net Gratis Instalasi!', catatan: 'Promo spesial Januari - Bebas biaya pemasangan awal tahun' },
+        { bulan: '02', judul: 'Poster Promo Februari: Paket WiFi Keluarga Hemat Mulai 100 Ribuan!', catatan: 'Highlight harga flat bulanan unlimited sekeluarga' },
+        { bulan: '03', judul: 'Poster Promo Berkah Ramadan: Internet Lancar Sahur & Ngabuburit!', catatan: 'Paket internet stabil untuk streaming & silaturahmi Ramadan' },
+        { bulan: '04', judul: 'Poster Promo Pasca Lebaran: Pindah Provider Gratis Upgrade Speed!', catatan: 'Penawaran khusus bagi warga yang ingin beralih ke Jawara Net' },
+        { bulan: '05', judul: 'Poster Promo Mei: Paket Belajar & WFH Anti Buffering!', catatan: 'Koneksi simetris stabil untuk pelajar, mahasiswa & pekerja remote' },
+        { bulan: '06', judul: 'Poster Promo Liburan Sekolah: Streaming & Mabar Sepuasnya Tanpa FUP!', catatan: 'Promo spesial liburan kenaikan kelas untuk keluarga' },
+        { bulan: '07', judul: 'Poster Promo Juli: Program Referral Ajak Tetangga Diskon Tagihan!', catatan: 'Ajak tetangga pasang Jawara Net, dapat potongan tagihan bulanan' },
+        { bulan: '08', judul: 'Poster Promo Kemerdekaan: Merdeka dari Lemot Bareng Jawara Net!', catatan: 'Diskon spesial HUT RI ke-81 untuk pemasangan baru' },
+        { bulan: '09', judul: 'Poster Promo September: Paket UMKM & Toko Online Makin Cuan!', catatan: 'Dukungan internet cepat untuk live jualan & kasir online' },
+        { bulan: '10', judul: 'Poster Promo Oktober: Pasang Hari Ini, Aktif Hari Ini Juga!', catatan: 'Highlight kecepatan respon teknisi lokal Jawara Net' },
+        { bulan: '11', judul: 'Poster Promo 11.11 Jawara Net: Bonus Bandwidth 3 Bulan Pertama!', catatan: 'Flash sale pemasangan baru spesial bulan November' },
+        { bulan: '12', judul: 'Poster Promo Akhir Tahun: Pasang Sekarang, Bayar Bulan Depan!', catatan: 'Promo tutup tahun 2026 dengan kemudahan pembayaran' }
+      ];
+
+      promoBulanan.forEach((pb, idx) => {
+        items.push({
+          id: `poster-promo-${idx + 1}`,
+          judul: pb.judul,
+          kategori: 'Poster Promo',
+          tanggal: `2026-${pb.bulan}-05`,
+          platform: 'Feed IG, Story WA, Facebook & Cetak Brosur',
+          prioritas: 'Sangat Penting',
+          status: 'Ide / Konsep',
+          pic: 'Ubed',
+          linkAset: '',
+          catatan: pb.catatan,
+          naskah: `📣 KONSEP POSTER PROMOSI BULANAN JAWARA NET:\n• Judul Utama: ${pb.judul.replace('Poster ', '')}\n• Poin Keunggulan: Unlimited Tanpa FUP | Teknisi Lokal Fast Response | Harga Terjangkau\n• Call To Action: "Hubungi WhatsApp Admin Jawara Net Sekarang - Slot Terbatas!"`
+        });
+      });
+
+      const temaPostKonten = [
+        {
+          judul: 'POST KONTEN: Tips Maksimalkan Sinyal WiFi di Setiap Sudut Rumah',
+          jamFyp: '19.30 WIB (Prime Time Malam)',
+          catatan: '⏰ Jam FYP: 19.30 WIB | Edukasi penempatan router agar koneksi stabil & kencang',
+          naskah: `⏰ JADWAL UPLOAD FYP: Pukul 19.30 WIB (Prime Time Malam)\n\n📱 KONSEP SLIDE / REELS:\n• Slide 1: Router ditaruh di pojok lemari? Pantes sinyal WiFi kurang maksimal!\n• Slide 2: Letakkan router di area tengah & terbuka, jauh dari dinding tebal atau perangkat elektronik besar.\n• Slide 3: Pakai koneksi Fiber Optic Jawara Net untuk streaming & gaming tanpa lag.\n\n🎵 CAPTION TIKTOK SIAP SALIN:\nPantesan sinyal WiFi di kamar suka ngadat, ternyata posisi routernya masih salah! 😭 Coba geser ke titik tengah rumah biar makin ngebut. Simpan & bagikan ke orang rumah ya!\n\n#JawaraNet #TipsWiFi #WiFiLemot #InternetCepat #WiFiRumah #FYP`
+        },
+        {
+          judul: 'POST KONTEN: Behind The Scene Persiapan Live Jawara Multimedia',
+          jamFyp: '12.15 WIB (Jam Istirahat Siang)',
+          catatan: '⏰ Jam FYP: 12.15 WIB | Dokumentasi kru & peralatan siaran langsung masjid',
+          naskah: `⏰ JADWAL UPLOAD FYP: Pukul 12.15 WIB (Jam Istirahat Siang)\n\n🎥 KONSEP VISUAL:\n• Foto/Reels singkat tim Jawara Multimedia cek kamera, mixer audio & koneksi Jawara Net sebelum siaran di Masjid Besar Daarul Muttaqien.\n\n🎵 CAPTION TIKTOK SIAP SALIN:\nDi balik siaran langsung kajian & Sholat Jum'at yang jernih dari Masjid Besar Daarul Muttaqien, ada tim Jawara Multimedia & koneksi stabil Jawara Net yang stand-by sejak awal 🎥✨ Semangat berkarya!\n\n#JawaraMultimedia #JawaraNet #BehindTheScenes #LiveStreaming #MasjidDaarulMuttaqien #FYP`
+        },
+        {
+          judul: 'POST KONTEN: Testimoni Pelanggan Setia WiFi Jawara Net',
+          jamFyp: '20.00 WIB (Jam Santai Keluarga)',
+          catatan: '⏰ Jam FYP: 20.00 WIB | Bukti kepuasan warga & UMKM pengguna Jawara Net',
+          naskah: `⏰ JADWAL UPLOAD FYP: Pukul 20.00 WIB (Jam Santai Keluarga)\n\n💬 KONSEP VISUAL:\n• Kutipan atau video singkat pelanggan (UMKM / keluarga / pelajar) yang terbantu internet lancar Jawara Net.\n\n🎵 CAPTION TIKTOK SIAP SALIN:\nAlhamdulillah makin banyak warga & UMKM yang terbantu internet kencang tanpa drama kuota habis bareng Jawara Net 🙌 Kamu kapan pindah ke WiFi yang stabil?\n\n#JawaraNet #TestimoniPelanggan #WiFiUnlimited #UMKMIndonesia #InternetStabil #FYP`
+        },
+        {
+          judul: 'POST KONTEN: Edukasi Internet Sehat & Aman untuk Keluarga',
+          jamFyp: '16.30 WIB (Sore Pulang Kerja/Sekolah)',
+          catatan: '⏰ Jam FYP: 16.30 WIB | Konten bermanfaat mingguan untuk followers Jawara Net',
+          naskah: `⏰ JADWAL UPLOAD FYP: Pukul 16.30 WIB (Sore Pulang Kerja/Sekolah)\n\n🛡️ KONSEP SLIDE / REELS:\n• Slide 1: 3 Langkah Mudah Bikin Internet di Rumah Lebih Aman untuk Anak.\n• Slide 2: Aktifkan SafeSearch, atur jadwal penggunaan gadget, dan dampingi tontonan anak.\n\n🎵 CAPTION TIKTOK SIAP SALIN:\nWiFi di rumah kencang itu wajib, tapi tetap aman buat anak jauh lebih penting 🛡️✨ Yuk terapkan 3 cara simpel ini di rumah! Save biar nggak lupa.\n\n#JawaraNet #InternetSehat #ParentingDigital #WiFiKeluarga #TipsKeluarga #FYP`
+        }
+      ];
+
+      const temaMingguan = [
+        {
+          judul: 'PROMO: Pasang Baru WiFi Jawara Net Gratis Biaya Instalasi!',
+          catatan: 'Fokus promo hemat biaya pasang untuk pelanggan baru',
+          naskah: `🎬 HOOK (0-3 Detik):\n"Mau pasang WiFi di rumah tapi takut biaya pasangnya mahal? Tonton video ini sampai habis!"\n\n📢 ISI PROMO (4-20 Detik):\n"Kabar gembira buat warga sekitar! Minggu ini Jawara Net lagi ada PROMO SPESIAL PASANG BARU! Gratis biaya instalasi dan alat dipinjamkan, langsung aktif hari ini juga. Internet fiber optic ngebut, bebas FUP!"\n\n👉 CALL TO ACTION (21-30 Detik):\n"Kuota promo minggu ini terbatas cuma buat 15 rumah pertama! Buruan chat WhatsApp Jawara Net sekarang!"`
+        },
+        {
+          judul: 'PROMO: Paket WiFi Keluarga Hemat Mulai 100 Ribuan Sebulan!',
+          catatan: 'Highlight harga terjangkau untuk kebutuhan satu rumah',
+          naskah: `🎬 HOOK (0-3 Detik):\n"Patungan beli kuota sekeluarga habis ratusan ribu tiap bulan? Mending pasang WiFi unlimited dari Jawara Net!"\n\n📢 ISI PROMO (4-20 Detik):\n"Cuma mulai 100 ribuan per bulan, satu rumah bisa internetan sepuasnya 24 jam tanpa takut kuota habis! Koneksi stabil walau dipakai banyak HP dan Smart TV bersamaan."\n\n👉 CALL TO ACTION (21-30 Detik):\n"Cek apakah rumahmu sudah masuk area jaringan Jawara Net! Langsung DM atau WA admin sekarang!"`
+        },
+        {
+          judul: 'PROMO: Upgrade Kecepatan Internet Tambah Bandwidth Harga Tetap!',
+          catatan: 'Penawaran khusus pindahan dari provider lain',
+          naskah: `🎬 HOOK (0-3 Detik):\n"WiFi sebelah sering gangguan pas hujan atau jam sibuk? Saatnya pindah ke Jawara Net!"\n\n📢 ISI PROMO (4-20 Detik):\n"Khusus minggu ini, ada promo spesial buat kamu yang beralih ke Jawara Net! Dapatkan gratis upgrade kecepatan selama 3 bulan pertama plus prioritas layanan teknisi lokal!"\n\n👉 CALL TO ACTION (21-30 Detik):\n"Hubungi WA Jawara Net di bio sekarang sebelum kuota promo habis!"`
+        },
+        {
+          judul: 'PROMO: Ajak Tetangga Pasang Jawara Net, Dapat Diskon Tagihan!',
+          catatan: 'Program referral pelanggan ajak tetangga/saudara',
+          naskah: `🎬 HOOK (0-3 Detik):\n"Punya tetangga yang sering numpang WiFi? Ajakin pasang Jawara Net aja, kamu langsung dapat potongan tagihan!"\n\n📢 ISI PROMO (4-20 Detik):\n"Ikutan program Referral Jawara Net! Setiap kamu merekomendasikan tetangga untuk pasang baru, kamu langsung dapat diskon tagihan bulan depan!"\n\n👉 CALL TO ACTION (21-30 Detik):\n"Bagikan video ini ke tetangga sebelahmu dan konfirmasi ke admin Jawara Net!"`
+        }
+      ];
+
+      let currentDate = new Date(2026, 0, 1);
+      const endDate = new Date(2026, 11, 31);
+      let weekCounter = 1;
+      let postCounter = 1;
+      let jumatCounter = 1;
+      let kajianCounter = 1;
+
+      while (currentDate <= endDate) {
+        const yyyy = currentDate.getFullYear();
+        const mm = String(currentDate.getMonth() + 1).padStart(2, '0');
+        const dd = String(currentDate.getDate()).padStart(2, '0');
+        const dateStr = `${yyyy}-${mm}-${dd}`;
+        const dayOfWeek = currentDate.getDay();
+
+        if (dayOfWeek === 2 || dayOfWeek === 4) {
+          const namaHari = dayOfWeek === 2 ? 'Selasa' : 'Kamis';
+          items.push({
+            id: `live-kajian-${kajianCounter}`,
+            judul: `Live Kajian Ba'da Sholat Shubuh - Masjid Besar Daarul Muttaqien (${namaHari} #${kajianCounter})`,
+            kategori: 'Live Streaming',
+            tanggal: dateStr,
+            platform: 'YouTube & FB Jawara Multimedia',
+            prioritas: 'Penting',
+            status: 'Ide / Konsep',
+            pic: 'Ubed',
+            linkAset: '',
+            catatan: `Siaran langsung kajian rutin ba'da Shubuh (Pukul 04.45 WIB) di Masjid Besar Daarul Muttaqien - Jawara Multimedia`,
+            naskah: `📡 RUNDOWN LIVE STREAMING JAWARA MULTIMEDIA:\n• Program: Live Kajian Ba'da Sholat Shubuh (${namaHari})\n• Lokasi: Masjid Besar Daarul Muttaqien\n• Waktu Stand-by Alat: 15 menit sebelum adzan Shubuh\n• Cek Audio & Kamera: Pastikan mic imam/ustadz jernih & koneksi internet Jawara Net stabil\n• Caption Live: "Assalamu'alaikum Warahmatullahi Wabarakatuh. Selamat menyimak Live Kajian Ba'da Sholat Shubuh dari Masjid Besar Daarul Muttaqien bersama Jawara Multimedia. Semoga membawa keberkahan bagi kita semua."`
+          });
+          kajianCounter++;
+        }
+
+        if (dayOfWeek === 5) {
+          const paket = temaMingguan[(weekCounter - 1) % temaMingguan.length];
+          items.push({
+            id: `konten-w-${weekCounter}`,
+            judul: `Minggu #${weekCounter} - ${paket.judul}`,
+            kategori: 'Konten',
+            tanggal: dateStr,
+            platform: 'IG Reels, TikTok & FB Jawara Net',
+            prioritas: 'Sangat Penting',
+            status: 'Ide / Konsep',
+            pic: 'Ubed',
+            linkAset: '',
+            catatan: paket.catatan,
+            naskah: paket.naskah
+          });
+          weekCounter++;
+
+          items.push({
+            id: `live-jumat-${jumatCounter}`,
+            judul: `Live Sholat Jum'at & Khutbah - Masjid Besar Daarul Muttaqien (Jum'at #${jumatCounter})`,
+            kategori: 'Live Streaming',
+            tanggal: dateStr,
+            platform: 'YouTube & FB Jawara Multimedia',
+            prioritas: 'Sangat Penting',
+            status: 'Ide / Konsep',
+            pic: 'Ubed',
+            linkAset: '',
+            catatan: `Siaran langsung Sholat Jum'at (Pukul 11.30 WIB) di Masjid Besar Daarul Muttaqien - Jawara Multimedia`,
+            naskah: `🕌 RUNDOWN LIVE SHOLAT JUM'AT - JAWARA MULTIMEDIA:\n• Lokasi: Masjid Besar Daarul Muttaqien\n• Waktu Persiapan: Pukul 11.00 WIB (Cek kamera mimbar, audio mixer masjid, dan bitrate upload)\n• Mulai Live: Pukul 11.30 WIB (Tilawah pengantar hingga selesai Sholat Jum'at)\n• Caption Live: "Siaran Langsung Pelaksanaan Ibadah Sholat Jum'at dari Masjid Besar Daarul Muttaqien bersama Jawara Multimedia. Didukung koneksi cepat & stabil dari Jawara Net."`
+          });
+          jumatCounter++;
+        }
+
+        if (dayOfWeek === 6) {
+          const postItem = temaPostKonten[(postCounter - 1) % temaPostKonten.length];
+          items.push({
+            id: `post-konten-${postCounter}`,
+            judul: `Post #${postCounter} - ${postItem.judul}`,
+            kategori: 'Post Konten',
+            tanggal: dateStr,
+            platform: `TikTok, IG Reels & FB (${postItem.jamFyp})`,
+            prioritas: 'Penting',
+            status: 'Ide / Konsep',
+            pic: 'Ubed',
+            linkAset: '',
+            catatan: `${postItem.catatan} (Produksi konten hari Jum'at)`,
+            naskah: postItem.naskah
+          });
+          postCounter++;
+        }
+
+        currentDate.setDate(currentDate.getDate() + 1);
+      }
+
+      return items;
+    }
+
+    const defaultData2026 = generateJawaraNet2026Data();
+
+    let schedules = [];
+    let activeCategory = 'ALL';
+    let activeScriptItem = null;
+    let activeIdeaFilter = 'ALL';
+
+    const contentIdeasBank = [
+      {
+        id: 'idea-1',
+        topik: 'Promo & Sales',
+        format: 'Reels / TikTok (20-30 dtk)',
+        jamFyp: '19.30 WIB',
+        judul: 'Drama "Kuota Menipis Pas Lagi Seru-Serunya"',
+        hook: 'Lagi asik nonton/mabar eh muncul notif kuota habis? 😭',
+        visual: 'Ekspresi kaget lihat HP lalu beralih ke WiFi Jawara Net yang lancar tanpa batas.',
+        caption: 'Nggak perlu drama kuota sekarat lagi! Pasang WiFi Jawara Net di rumah biar internetan tenang 24 jam. Cek promo minggu ini di bio/WA admin! #JawaraNet #WiFiUnlimited #AntiLemot #FYP'
+      },
+      {
+        id: 'idea-2',
+        topik: 'Edukasi WiFi',
+        format: 'Carousel / Slide Foto (3-4 Slide)',
+        jamFyp: '16.30 WIB',
+        judul: 'Kesalahan Peletakan Router yang Bikin Sinyal Lemah',
+        hook: 'Router ngumpet di balik lemari atau pojok ruangan? Itu penyebab sinyal drop!',
+        visual: 'Foto perbandingan posisi router yang kurang ideal vs posisi terbuka di tengah rumah.',
+        caption: 'Posisi router sangat berpengaruh ke jangkauan sinyal WiFi di rumah. Yuk atur posisinya agar makin maksimal! Simpan & share tips ini ya. #TipsWiFi #JawaraNet #SinyalKuat #FYP'
+      },
+      {
+        id: 'idea-3',
+        topik: 'Multimedia & Masjid',
+        format: 'Behind The Scene (Video / Foto)',
+        jamFyp: '12.15 WIB',
+        judul: 'Persiapan Kru Multimedia Sebelum Siaran Langsung',
+        hook: 'Sebelum live dimulai, tim cek audio, kamera & koneksi dulu biar siaran jernih.',
+        visual: 'Cuplikan cek kabel/audio mixer, kamera, dan kesiapan tim di Masjid Besar Daarul Muttaqien.',
+        caption: 'Di balik siaran langsung yang nyaman ditonton jamaah, ada persiapan tim & koneksi yang terjaga. Semangat berkarya Jawara Multimedia! #JawaraMultimedia #MasjidDaarulMuttaqien #LiveStreaming'
+      },
+      {
+        id: 'idea-4',
+        topik: 'Relatable & UMKM',
+        format: 'Video Testimoni Singkat',
+        jamFyp: '20.00 WIB',
+        judul: 'Cerita Pelanggan & UMKM Pakai Internet Lancar',
+        hook: 'Gimana rasanya jualan & kerja online kalau internetnya stabil terus?',
+        visual: 'Wawancara singkat 15-20 detik bersama pelanggan/UMKM tentang pengalaman memakai layanan.',
+        caption: 'Koneksi yang stabil bikin urusan usaha dan keluarga jauh lebih lancar. Terima kasih sudah mempercayakan kebutuhan internetnya! #JawaraNet #UMKM #Testimoni #FYP'
+      },
+      {
+        id: 'idea-5',
+        topik: 'Promo & Sales',
+        format: 'Reels / TikTok (20-30 dtk)',
+        jamFyp: '19.30 WIB (Sabtu)',
+        judul: 'Hitung-Hitung Hemat: Patungan Kuota vs Pasang WiFi',
+        hook: 'Kalau total beli kuota sebulan udah segini, mending sekalian pasang WiFi nggak sih?',
+        visual: 'Papan tulis/grafis sederhana perbandingan pengeluaran kuota bulanan dengan paket WiFi.',
+        caption: 'Coba hitung pengeluaran kuota sekeluarga tiap bulan—sering kali lebih hemat pakai WiFi rumah yang stabil. Yuk konsultasi paketnya! #JawaraNet #HematWiFi #PostSabtu #FYP'
+      },
+      {
+        id: 'idea-6',
+        topik: 'Edukasi WiFi',
+        format: 'Tips Cepat (15-20 dtk)',
+        jamFyp: '19.30 WIB (Sabtu)',
+        judul: '3 Kebiasaan Simpel Jaga Internet Rumah Tetap Aman',
+        hook: 'Internet kencang di rumah perlu diimbangi aturan aman buat keluarga.',
+        visual: 'Ilustrasi pengaturan waktu layar, filter konten aman, dan komunikasi keluarga.',
+        caption: 'Internet sehat bikin rumah makin nyaman untuk belajar dan berkarya. Terapkan pelan-pelan bersama keluarga di rumah ya! #InternetSehat #KeluargaDigital #JawaraNet #FYP'
+      }
+    ];
+
+    const liveChecklistMaster = [
+      { id: 'chk-cam', label: 'Kamera & Tripod / Gimbal' },
+      { id: 'chk-mic', label: 'Mic Imam / Ustadz & Kabel' },
+      { id: 'chk-mixer', label: 'Audio Mixer & Capture Card' },
+      { id: 'chk-net', label: 'Koneksi Jawara Net & Backup' },
+      { id: 'chk-pwr', label: 'Baterai Cadangan & Roll Kabel' },
+      { id: 'chk-link', label: 'Stream Key / Link YT & FB Siap' }
+    ];
+
+    function renderLiveChecklist() {
+      const card = document.getElementById('live-checklist-card');
+      const container = document.getElementById('live-checklist-items');
+      const labelEl = document.getElementById('checklist-progress-label');
+      if (!card || !container || !labelEl) return;
+
+      if (activeCategory !== 'Live Streaming') {
+        card.classList.add('hidden');
+        return;
+      }
+
+      card.classList.remove('hidden');
+      const savedChecks = JSON.parse(localStorage.getItem('jawara_live_checklist_v1') || '{}');
+      let checkedCount = 0;
+
+      container.innerHTML = liveChecklistMaster.map(item => {
+        const isChecked = !!savedChecks[item.id];
+        if (isChecked) checkedCount++;
+        return `
+          <label class="flex items-center gap-2 p-2 rounded-xl bg-white/90 border border-emerald-200/70 cursor-pointer select-none">
+            <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleChecklistItem('${item.id}', this.checked)" class="rounded text-emerald-600 focus:ring-emerald-500">
+            <span class="font-semibold text-slate-700 ${isChecked ? 'line-through text-slate-400' : ''}">${item.label}</span>
+          </label>
+        `;
+      }).join('');
+
+      labelEl.textContent = `${checkedCount}/${liveChecklistMaster.length} Siap`;
+    }
+
+    function toggleChecklistItem(id, checked) {
+      const savedChecks = JSON.parse(localStorage.getItem('jawara_live_checklist_v1') || '{}');
+      savedChecks[id] = checked;
+      localStorage.setItem('jawara_live_checklist_v1', JSON.stringify(savedChecks));
+      renderLiveChecklist();
+    }
+
+    function loadData() {
+      if (isGasEnvironment) {
+        google.script.run
+          .withSuccessHandler((data) => {
+            schedules = Array.isArray(data) && data.length > 0 ? data : defaultData2026;
+            renderSchedules();
+          })
+          .withFailureHandler((err) => {
+            console.warn('Gagal memuat dari Sheets, pakai preset lokal:', err);
+            schedules = defaultData2026;
+            renderSchedules();
+          })
+          .getSchedulesFromSheet();
+      } else {
+        try {
+          const saved = localStorage.getItem('jawara_creator_2026_v7');
+          schedules = saved ? JSON.parse(saved) : defaultData2026;
+        } catch (err) {
+          schedules = defaultData2026;
+        }
+        renderSchedules();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initPwaManifest();
+      if (typeof lucide !== 'undefined' && lucide.createIcons) {
+        lucide.createIcons();
+      }
+      initSessionAndAuth();
+      starahJ91ZuNL8Y2px8iYciYeHN8sfSh5eXH8();
+    });
+
+    function getActivePersistentReminder(nowDate = new Date()) {
+      const day = nowDate.getDay();
+      const hour = nowDate.getHours();
+
+      if (day === 1 || (day === 2 && hour < 5)) {
+        const end = new Date(nowDate);
+        if (day === 1) end.setDate(end.getDate() + 1);
+        end.setHours(5, 0, 0, 0);
+        return {
+          tag: 'jawara-kajian-selasa',
+          title: 'JAWARA • Pengingat Live Kajian Shubuh (Selasa 04.45 WIB)',
+          body: 'Siapkan kamera, mic & koneksi Jawara Net di Masjid Besar Daarul Muttaqien. Notifikasi aktif hingga Selasa 05.00 WIB.',
+          untilLabel: 'Aktif s/d Selasa 05.00 WIB',
+          expiresAt: end.getTime()
+        };
+      }
+
+      if (day === 3 || (day === 4 && hour < 5)) {
+        const end = new Date(nowDate);
+        if (day === 3) end.setDate(end.getDate() + 1);
+        end.setHours(5, 0, 0, 0);
+        return {
+          tag: 'jawara-kajian-kamis',
+          title: 'JAWARA • Pengingat Live Kajian Shubuh (Kamis 04.45 WIB)',
+          body: 'Siapkan kamera, mic & koneksi Jawara Net di Masjid Besar Daarul Muttaqien. Notifikasi aktif hingga Kamis 05.00 WIB.',
+          untilLabel: 'Aktif s/d Kamis 05.00 WIB',
+          expiresAt: end.getTime()
+        };
+      }
+
+      if ((day === 4 && hour >= 5) || (day === 5 && hour < 14)) {
+        const end = new Date(nowDate);
+        if (day === 4) end.setDate(end.getDate() + 1);
+        end.setHours(14, 0, 0, 0);
+        return {
+          tag: 'jawara-jumat-siaga',
+          title: 'JAWARA • Siaga Live Sholat Jum\'at & Produksi Konten Promo',
+          body: 'Masjid Besar Daarul Muttaqien (11.30 WIB) & syuting Konten Promo Jawara Net. Aktif hingga Jum\'at 14.00 WIB.',
+          untilLabel: 'Aktif s/d Jum\'at 14.00 WIB',
+          expiresAt: end.getTime()
+        };
+      }
+
+      return null;
+    }
+
+    function getJawaraNotifIconUrl() {
+      const svgIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="28" fill="#050505"/><rect x="20" y="29" width="11" height="11" rx="3" fill="#dc2626"/><rect x="36" y="17" width="16" height="16" rx="3.5" fill="#f3f4f6"/><rect x="33" y="42" width="11" height="11" rx="2.5" fill="#e5e7eb"/><rect x="48" y="36" width="16" height="16" rx="3.5" fill="#f3f4f6"/><path d="M 67 15 L 76 20 L 76 77 C 76 85, 68 91, 56 97 C 38 89, 27 79, 27 67 C 27 61, 30 56, 36 53 L 36 69 C 36 75, 44 80, 55 85 C 63 81, 67 77, 67 72 Z" fill="#ffffff"/><path d="M 39 51 C 39 48.5, 41.8 47, 44 48.3 L 65 60.5 C 67.2 61.8, 67.2 65.2, 65 66.5 L 44 78.7 C 41.8 80, 39 78.5, 39 76 Z" fill="#dc2626"/></svg>`;
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgIcon);
+    }
+
+    async function syncPerahJ91ZuNL8Y2px8iYciYeHN8sfSh5eXH8() {
+      const activeWindow = getActivePersistentReminder(new Date());
+      const bannerEl = document.getElementById('sticky-reminder-banner');
+      const notifBarEl = document.getElementById('app-notification-bar');
+      const dotEl = document.getElementById('reminder-active-dot');
+      const isOnHomeMenu = !document.getElementById('home-view')?.classList.contains('hidden');
+
+      if (activeWindow) {
+        if (notifBarEl) {
+          document.getElementById('notif-bar-title').textContent = activeWindow.title;
+          document.getElementById('notif-bar-sub').textContent = activeWindow.untilLabel + ' • ' + activeWindow.body;
+          if (isOnHomeMenu) {
+            notifBarEl.classList.remove('hidden');
+          } else {
+            notifBarEl.classList.add('hidden');
+          }
+        }
+        if (bannerEl) {
+          document.getElementById('sticky-reminder-title').textContent = activeWindow.title;
+          document.getElementById('sticky-reminder-body').textContent = activeWindow.body;
+          document.getElementById('sticky-reminder-until').textContent = activeWindow.untilLabel;
+          if (isOnHomeMenu) {
+            bannerEl.classList.remove('hidden');
+          } else {
+            bannerEl.classList.add('hidden');
+          }
+        }
+        if (dotEl) dotEl.classList.remove('hidden');
+
+        if ('Notification' in window && Notification.permission === 'granted') {
+          try {
+            const reg = await navigator.serviceWorker?.getRegistration();
+            const options = {
+              body: activeWindow.body,
+              icon: getJawaraNotifIconUrl(),
+              badge: getJawaraNotifIconUrl(),
+              tag: activeWindow.tag,
+              requireInteraction: true,
+              renotify: false,
+              silent: true,
+              data: { persistent: true, expiresAt: activeWindow.expiresAt }
+            };
+            if (reg) {
+              const existing = await reg.getNotifications({ tag: activeWindow.tag });
+              if (!existing || existing.length === 0) {
+                await reg.showNotification(activeWindow.title, options);
+              }
+            } else {
+              new Notification(activeWindow.title, options);
+            }
+          } catch (err) {
+            console.warn('Notifikasi sistem tidak tersedia:', err);
+          }
+        }
+      } else {
+        if (notifBarEl) notifBarEl.classList.add('hidden');
+        if (bannerEl) bannerEl.classList.add('hidden');
+        if (dotEl) dotEl.classList.add('hidden');
+
+        try {
+          const reg = await navigator.serviceWorker?.getRegistration();
+          if (reg) {
+            const allNotifs = await reg.getNotifications();
+            allNotifs.forEach(n => n.close());
+          }
+        } catch (err) {}
+      }
+    }
+
+    function starahJ91ZuNL8Y2px8iYciYeHN8sfSh5eXH8() {
+      syncPerahJ91ZuNL8Y2px8iYciYeHN8sfSh5eXH8();
+      setInterval(syncPerahJ91ZuNL8Y2px8iYciYeHN8sfSh5eXH8, 30000);
+    }
+
+    function openReminderModal() {
+      const modal = document.getElementById('reminder-modal');
+      const badge = document.getElementById('notif-permission-badge');
+      if (badge) {
+        if (!('Notification' in window)) {
+          badge.textContent = 'Tidak Didukung Browser Ini';
+        } else if (Notification.permission === 'granted') {
+          badge.textContent = '✅ Aktif (Diizinkan)';
+          badge.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-emerald-100 text-emerald-800';
+        } else if (Notification.permission === 'denied') {
+          badge.textContent = '⚠️ Diblokir Browser';
+          badge.className = 'px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-rose-100 text-rose-800';
+        } else {
+          badge.textContent = 'Belum Diaktifkan';
+        }
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeReminderModal() {
+      const modal = document.getElementById('reminder-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    async function enableStickyNotifications() {
+      if (!('Notification' in window)) {
+        showToast('Browser ini belum mendukung notifikasi sistem.');
+        return;
+      }
+      const perm = await Notification.requestPermission();
+      openReminderModal();
+      if (perm === 'granted') {
+        await syncPerahJ91ZuNL8Y2px8iYciYeHN8sfSh5eXH8();
+        showToast('Notifikasi pengingat siaga diaktifkan!');
+      } else {
+        showToast('Izin notifikasi belum diberikan.');
+      }
+    }
+
+    async function sendTestStickyNotification() {
+      if (!('Notification' in window)) {
+        showToast('Browser tidak mendukung notifikasi.');
+        return;
+      }
+      if (Notification.permission !== 'granted') {
+        const perm = await Notification.requestPermission();
+        if (perm !== 'granted') {
+          showToast('Aktifkan izin notifikasi terlebih dahulu.');
+          return;
+        }
+      }
+      const activeWindow = getActivePersistentReminder(new Date()) || {
+        tag: 'jawara-test-siaga',
+        title: 'JAWARA • Siaga Live & Konten Jawara Creator 2026',
+        body: 'Contoh notifikasi siaga yang menempel di layar kunci HP selama jadwal pengingat berlangsung.',
+        expiresAt: Date.now() + 60 * 60 * 1000
+      };
+      const reg = await navigator.serviceWorker?.getRegistration();
+      const opts = {
+        body: activeWindow.body,
+        icon: getJawaraNotifIconUrl(),
+        badge: getJawaraNotifIconUrl(),
+        tag: activeWindow.tag,
+        requireInteraction: true,
+        renotify: true,
+        silent: true,
+        data: { persistent: true, expiresAt: activeWindow.expiresAt }
+      };
+      if (reg) {
+        await reg.showNotification(activeWindow.title, opts);
+      } else {
+        new Notification(activeWindow.title, opts);
+      }
+      showToast('Notifikasi siaga dikirim ke layar HP!');
+    }
+
+    function initSessionAndAuth() {
+      const savedSession = sessionStorage.getItem('jawara_active_user');
+      if (savedSession) {
+        try {
+          currentUser = JSON.parse(savedSession);
+          applyLoggedInUserUI();
+          loadData();
+          return;
+        } catch (err) {
+          sessionStorage.removeItem('jawara_active_user');
+        }
+      }
+      const loginEl = document.getElementById('login-screen');
+      if (loginEl) loginEl.classList.remove('hidden');
+    }
+
+    function applyLoggedInUserUI() {
+      if (!currentUser) return;
+      document.getElementById('login-screen').classList.add('hidden');
+      document.getElementById('user-greeting-name').textContent = `Halo, ${currentUser.nama} ✨`;
+      document.getElementById('user-greeting-role').textContent = `${currentUser.divisi} • Jawara Net & Multimedia 2026`;
+    }
+
+    function handleTeamLogin(e) {
+      e.preventDefault();
+      const username = document.getElementById('login-username').value.trim();
+      const pin = document.getElementById('login-pin').value.trim();
+      const errorEl = document.getElementById('login-error');
+      const btn = document.getElementById('login-submit-btn');
+
+      errorEl.classList.add('hidden');
+      btn.disabled = true;
+      btn.textContent = 'Memeriksa Akun...';
+
+      if (isGasEnvironment) {
+        google.script.run
+          .withSuccessHandler((res) => {
+            btn.disabled = false;
+            btn.textContent = 'Masuk ke Ruang Kerja';
+            if (res && res.success) {
+              currentUser = res.user;
+              sessionStorage.setItem('jawara_active_user', JSON.stringify(currentUser));
+              applyLoggedInUserUI();
+              loadData();
+              showToast(`Selamat datang, ${currentUser.nama}!`);
+            } else {
+              errorEl.textContent = (res && res.message) || 'Username atau PIN salah!';
+              errorEl.classList.remove('hidden');
+            }
+          })
+          .verifyUserLogin(username, pin);
+      } else {
+        const storedAccs = JSON.parse(localStorage.getItem('jawara_team_accounts_v1') || 'null') || defaultSixAccounts;
+        const found = storedAccs.find(a => a.username.toLowerCase() === username.toLowerCase() && a.pin === pin);
+        btn.disabled = false;
+        btn.textContent = 'Masuk ke Ruang Kerja';
+        if (found) {
+          currentUser = { id: found.id, username: found.username, nama: found.nama, divisi: found.divisi };
+          sessionStorage.setItem('jawara_active_user', JSON.stringify(currentUser));
+          applyLoggedInUserUI();
+          loadData();
+          showToast(`Selamat datang, ${currentUser.nama}!`);
+        } else {
+          errorEl.textContent = 'Username atau PIN salah!';
+          errorEl.classList.remove('hidden');
+        }
+      }
+    }
+
+    function handleTeamLogout() {
+      sessionStorage.removeItem('jawara_active_user');
+      currentUser = null;
+      document.getElementById('login-username').value = '';
+      document.getElementById('login-pin').value = '';
+      document.getElementById('login-screen').classList.remove('hidden');
+      showToast('Berhasil keluar dari akun.');
+    }
+
+    function openTeamModal() {
+      const modal = document.getElementById('team-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+
+      if (isGasEnvironment) {
+        google.script.run
+          .withSuccessHandler((accs) => {
+            teamAccounts = accs || [];
+            renderTeamAccounts();
+          })
+          .getTeamAccounts();
+      } else {
+        teamAccounts = JSON.parse(localStorage.getItem('jawara_team_accounts_v1') || 'null') || [...defaultSixAccounts];
+        renderTeamAccounts();
+      }
+    }
+
+    function closeTeamModal() {
+      const modal = document.getElementById('team-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function renderTeamAccounts() {
+      const listEl = document.getElementById('team-accounts-list');
+      if (!listEl) return;
+
+      listEl.innerHTML = teamAccounts.map((acc, idx) => `
+        <div class="p-3.5 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-indigo-700">Akun #${idx + 1}</span>
+            <button type="button" onclick="saveTeamAccount('${acc.id}')" class="px-3 py-1 rounded-xl text-[11px] font-bold bg-indigo-600 text-white hover:bg-indigo-700">
+              Simpan Perubahan
+            </button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+            <div>
+              <label class="block font-bold text-slate-600 mb-1">Nama Anggota</label>
+              <input type="text" id="acc-nama-${acc.id}" value="${escapeHtml(acc.nama)}" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white">
+            </div>
+            <div>
+              <label class="block font-bold text-slate-600 mb-1">Divisi / Peran</label>
+              <input type="text" id="acc-divisi-${acc.id}" value="${escapeHtml(acc.divisi)}" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white">
+            </div>
+            <div>
+              <label class="block font-bold text-slate-600 mb-1">Username</label>
+              <input type="text" id="acc-user-${acc.id}" value="${escapeHtml(acc.username)}" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white">
+            </div>
+            <div>
+              <label class="block font-bold text-slate-600 mb-1">PIN Akses</label>
+              <input type="text" id="acc-pin-${acc.id}" value="${escapeHtml(acc.pin)}" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white">
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function saveTeamAccount(id) {
+      const updatedAcc = {
+        id: id,
+        nama: document.getElementById(`acc-nama-${id}`).value.trim(),
+        divisi: document.getElementById(`acc-divisi-${id}`).value.trim(),
+        username: document.getElementById(`acc-user-${id}`).value.trim().toLowerCase(),
+        pin: document.getElementById(`acc-pin-${id}`).value.trim()
+      };
+
+      if (!updatedAcc.nama || !updatedAcc.username || !updatedAcc.pin) {
+        showToast('Nama, username, dan PIN tidak boleh kosong.');
+        return;
+      }
+
+      if (isGasEnvironment) {
+        google.script.run
+          .withSuccessHandler((accs) => {
+            teamAccounts = accs || [];
+            renderTeamAccounts();
+            if (currentUser && currentUser.id === id) {
+              currentUser = {
+                id: updatedAcc.id,
+                username: updatedAcc.username,
+                nama: updatedAcc.nama,
+                divisi: updatedAcc.divisi
+              };
+              sessionStorage.setItem('jawara_active_user', JSON.stringify(currentUser));
+              applyLoggedInUserUI();
+            }
+            showToast('Profil akun tim diperbarui!');
+          })
+          .withFailureHandler((err) => {
+            showToast('Gagal menyimpan akun: ' + (err && err.message ? err.message : 'Coba lagi'));
+          })
+          .updateTeamAccount(updatedAcc);
+      } else {
+        const stored = JSON.parse(localStorage.getItem('jawara_team_accounts_v1') || 'null') || [...defaultSixAccounts];
+        const nextList = stored.map(a => a.id === id ? updatedAcc : a);
+        localStorage.setItem('jawara_team_accounts_v1', JSON.stringify(nextList));
+        teamAccounts = nextList;
+        renderTeamAccounts();
+        if (currentUser && currentUser.id === id) {
+          currentUser = {
+            id: updatedAcc.id,
+            username: updatedAcc.username,
+            nama: updatedAcc.nama,
+            divisi: updatedAcc.divisi
+          };
+          sessionStorage.setItem('jawara_active_user', JSON.stringify(currentUser));
+          applyLoggedInUserUI();
+        }
+        showToast('Profil akun tim diperbarui!');
+      }
+    }
+
+    function hideAllMainViews() {
+      document.getElementById('home-view').classList.add('hidden');
+      document.getElementById('schedule-page-view').classList.add('hidden');
+      document.getElementById('my-tasks-page-view').classList.add('hidden');
+      document.getElementById('notes-page-view').classList.add('hidden');
+      document.getElementById('ideas-page-view').classList.add('hidden');
+      document.getElementById('tutorial-page-view').classList.add('hidden');
+      if (typeof syncPerahJ91ZuNL8Y2px8iYciYeHN8sfSh5eXH8 === 'function') {
+        syncPerahJ91ZuNL8Y2px8iYciYeHN8sfSh5eXH8();
+      }
+    }
+
+    function goBackHome() {
+      hideAllMainViews();
+      document.getElementById('home-view').classList.remove('hidden');
+      if (typeof syncPerahJ91ZuNL8Y2px8iYciYeHN8sfSh5eXH8 === 'function') {
+        syncPerahJ91ZuNL8Y2px8iYciYeHN8sfSh5eXH8();
+      }
+
+      document.querySelectorAll('.bottom-nav-btn').forEach(btn => {
+        btn.className = 'bottom-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-2xl text-slate-500 hover:bg-slate-100/80';
+      });
+      const homeNav = document.getElementById('nav-HOME');
+      if (homeNav) {
+        homeNav.className = 'bottom-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-2xl bg-gradient-to-tr from-violet-600 via-fuchsia-600 to-indigo-600 text-white shadow-md shadow-violet-500/25';
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openIdeasPage() {
+      hideAllMainViews();
+      document.getElementById('ideas-page-view').classList.remove('hidden');
+      renderIdeasPage();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setIdeaFilter(filterName) {
+      activeIdeaFilter = filterName;
+      document.querySelectorAll('.idea-filter-btn').forEach(btn => {
+        const isActive = btn.getAttribute('data-idea-filter') === filterName;
+        btn.className = isActive
+          ? 'idea-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-amber-500 text-white shadow-xs'
+          : 'idea-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 hover:bg-amber-50';
+      });
+      renderIdeasPage();
+    }
+
+    function renderIdeasPage() {
+      const grid = document.getElementById('ideas-grid');
+      const badge = document.getElementById('ideas-count-badge');
+      const searchEl = document.getElementById('idea-search-input');
+      if (!grid) return;
+
+      const q = searchEl ? searchEl.value.toLowerCase().trim() : '';
+      const list = contentIdeasBank.filter(item => {
+        const matchTopic = activeIdeaFilter === 'ALL' || item.topik === activeIdeaFilter;
+        const matchSearch = !q ||
+          item.judul.toLowerCase().includes(q) ||
+          item.hook.toLowerCase().includes(q) ||
+          item.visual.toLowerCase().includes(q) ||
+          item.caption.toLowerCase().includes(q);
+        return matchTopic && matchSearch;
+      });
+
+      if (badge) badge.textContent = `${list.length} Ide`;
+
+      grid.innerHTML = list.map(idea => `
+        <article class="schedule-card-modern rounded-3xl overflow-hidden card-hover flex flex-col justify-between">
+          <div class="p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-extrabold bg-amber-50 text-amber-800 border border-amber-200/80">
+                💡 ${escapeHtml(idea.topik)}
+              </span>
+              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-slate-900 text-white">
+                📅 Post Sabtu • ${escapeHtml(idea.jamFyp.replace(' (Sabtu)', ''))}
+              </span>
+            </div>
+
+            <h3 class="text-[15px] font-extrabold text-slate-900 leading-snug">
+              ${escapeHtml(idea.judul)}
+            </h3>
+
+            <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+              <span class="font-bold text-cyan-800 bg-cyan-50 border border-cyan-200/80 px-2.5 py-1 rounded-xl">
+                🎥 Produksi: Jum'at
+              </span>
+              <span class="font-bold text-indigo-700 bg-indigo-50/80 border border-indigo-100 px-2.5 py-1 rounded-xl">
+                🎬 ${escapeHtml(idea.format)}
+              </span>
+            </div>
+
+            <div class="space-y-2 text-xs text-slate-600">
+              <div class="p-2.5 rounded-2xl bg-slate-50 border border-slate-200/60">
+                <span class="block text-[10px] font-extrabold uppercase text-slate-400 mb-0.5">Hook Pembuka</span>
+                <span class="font-semibold text-slate-800">${escapeHtml(idea.hook)}</span>
+              </div>
+              <div class="p-2.5 rounded-2xl bg-slate-50 border border-slate-200/60">
+                <span class="block text-[10px] font-extrabold uppercase text-slate-400 mb-0.5">Konsep Visual (Syuting Jum'at)</span>
+                <span>${escapeHtml(idea.visual)}</span>
+              </div>
+              <div class="p-2.5 rounded-2xl bg-amber-50/50 border border-amber-200/60">
+                <span class="block text-[10px] font-extrabold uppercase text-amber-700 mb-0.5">Caption Post Sabtu Siap Salin</span>
+                <span class="text-slate-700 leading-relaxed">${escapeHtml(idea.caption)}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-3.5 bg-slate-50/90 border-t border-slate-200/70 grid grid-cols-2 gap-2">
+            <button type="button" onclick="copyIdeaPack('${idea.id}')" class="py-2.5 px-3 rounded-2xl text-xs font-extrabold bg-gradient-to-r from-amber-500 to-orange-600 text-white shadow-sm hover:opacity-95 flex items-center justify-center gap-1.5">
+              <i data-lucide="copy" class="w-3.5 h-3.5 shrink-0"></i>
+              <span>Salin Ide</span>
+            </button>
+            <button type="button" onclick="useIdeaAsSchedule('${idea.id}')" class="py-2.5 px-3 rounded-2xl text-xs font-extrabold bg-white border border-slate-200/90 text-slate-700 hover:bg-violet-50 hover:text-violet-700 hover:border-violet-200 transition-colors flex items-center justify-center gap-1.5">
+              <i data-lucide="calendar-plus" class="w-3.5 h-3.5 shrink-0"></i>
+              <span>Jadwalkan</span>
+            </button>
+          </div>
+        </article>
+      `).join('');
+
+      lucide.createIcons();
+    }
+
+    function getNextSaturday2026() {
+      const now = new Date();
+      const d = now.getFullYear() === 2026 ? new Date(now) : new Date(2026, 0, 3);
+      const diff = (6 - d.getDay() + 7) % 7;
+      d.setDate(d.getDate() + diff);
+      const yyyy = d.getFullYear();
+      const mm = String(d.getMonth() + 1).padStart(2, '0');
+      const dd = String(d.getDate()).padStart(2, '0');
+      return `${yyyy}-${mm}-${dd}`;
+    }
+
+    function copyIdeaPack(ideaId) {
+      const idea = contentIdeasBank.find(i => i.id === ideaId);
+      if (!idea) return;
+      const cleanJam = idea.jamFyp.replace(' (Sabtu)', '');
+      const text = `💡 *IDE KONTEN: ${idea.judul}*\n• Kategori: ${idea.topik} (${idea.format})\n• Produksi Konten: Hari Jum'at\n• Jadwal Post: Hari Sabtu • Jam FYP ${cleanJam}\n• Hook: ${idea.hook}\n• Visual: ${idea.visual}\n\n🎵 *Caption:*\n${idea.caption}`;
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+      showToast('Ide konten (Produksi Jum\'at • Post Sabtu) disalin!');
+    }
+
+    function useIdeaAsSchedule(ideaId) {
+      const idea = contentIdeasBank.find(i => i.id === ideaId);
+      if (!idea) return;
+      const cleanJam = idea.jamFyp.replace(' (Sabtu)', '');
+      openFormModal(false);
+      document.getElementById('input-judul').value = `POST KONTEN: ${idea.judul}`;
+      document.getElementById('input-kategori').value = 'Post Konten';
+      document.getElementById('input-tanggal').value = getNextSaturday2026();
+      document.getElementById('input-platform').value = `TikTok, IG Reels & FB (Sabtu • Jam FYP ${cleanJam})`;
+      document.getElementById('input-catatan').value = `⏰ Post Sabtu Jam FYP: ${cleanJam} | Produksi konten hari Jum'at`;
+      document.getElementById('input-naskah').value = `🎥 PRODUKSI KONTEN: Hari Jum'at\n⏰ JADWAL POST: Hari Sabtu Pukul ${cleanJam}\n\n🎯 HOOK:\n${idea.hook}\n\n🎬 VISUAL:\n${idea.visual}\n\n🎵 CAPTION:\n${idea.caption}`;
+      showToast('Ide dimuat untuk jadwal Post hari Sabtu!');
+    }
+
+    function openMyTasksPage() {
+      hideAllMainViews();
+      document.getElementById('my-tasks-page-view').classList.remove('hidden');
+
+      const namaUser = currentUser && currentUser.nama ? currentUser.nama : 'Tim Kreatif';
+      document.getElementById('my-tasks-title').textContent = `Tugas Saya — ${namaUser}`;
+      document.getElementById('my-tasks-subtitle').textContent = `Agenda 2026 dengan penanggung jawab (PIC) ${namaUser}`;
+
+      renderMyTasksPage();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderMyTasksPage() {
+      const grid = document.getElementById('my-tasks-grid');
+      const emptyEl = document.getElementById('my-tasks-empty');
+      if (!grid || !emptyEl) return;
+
+      const namaUser = currentUser && currentUser.nama ? currentUser.nama.toLowerCase() : '';
+      const myItems = [...schedules]
+        .filter(item => String(item.pic || '').toLowerCase() === namaUser)
+        .sort((a, b) => a.tanggal.localeCompare(b.tanggal));
+
+      const total = myItems.length;
+      const proses = myItems.filter(i => i.status && i.status.includes('Persiapan')).length;
+      const selesai = myItems.filter(i => i.status && i.status.includes('Siap')).length;
+
+      document.getElementById('mytask-total').textContent = total;
+      document.getElementById('mytask-proses').textContent = proses;
+      document.getElementById('mytask-selesai').textContent = selesai;
+
+      if (myItems.length === 0) {
+        grid.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      grid.innerHTML = myItems.map(item => buildScheduleCardHtml(item)).join('');
+      lucide.createIcons();
+    }
+
+    function getStoredTeamNotes() {
+      try {
+        const raw = localStorage.getItem('jawara_team_notes_list_v1');
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) return parsed;
+        }
+        return [];
+      } catch (err) {
+        return [];
+      }
+    }
+
+    function openNotesPage() {
+      hideAllMainViews();
+      document.getElementById('notes-page-view').classList.remove('hidden');
+      renderNotesPage();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function addTeamNote() {
+      const titleEl = document.getElementById('note-title-input');
+      const tagEl = document.getElementById('note-tag-input');
+      const bodyEl = document.getElementById('note-body-input');
+      if (!titleEl || !bodyEl) return;
+
+      const judul = titleEl.value.trim();
+      const isi = bodyEl.value.trim();
+      const tag = tagEl ? tagEl.value : 'Koordinasi Tim';
+
+      if (!judul && !isi) {
+        showToast('Isi judul atau detail catatan terlebih dahulu.');
+        return;
+      }
+
+      const notes = getStoredTeamNotes();
+      const nowLabel = new Date().toLocaleDateString('id-ID', { day: '2-digit', month: 'short', year: 'numeric' });
+      notes.unshift({
+        id: 'note-' + Date.now(),
+        judul: judul || 'Catatan Singkat Tim',
+        tag: tag,
+        isi: isi || judul,
+        penulis: currentUser && currentUser.nama ? currentUser.nama : 'Tim Kreatif',
+        waktu: nowLabel
+      });
+
+      localStorage.setItem('jawara_team_notes_list_v1', JSON.stringify(notes));
+      titleEl.value = '';
+      bodyEl.value = '';
+      renderNotesPage();
+      showToast('Catatan singkat berhasil disimpan!');
+    }
+
+    function deleteTeamNote(noteId) {
+      const notes = getStoredTeamNotes().filter(n => n.id !== noteId);
+      localStorage.setItem('jawara_team_notes_list_v1', JSON.stringify(notes));
+      renderNotesPage();
+      showToast('Catatan dihapus.');
+    }
+
+    function copyTeamNote(noteId) {
+      const note = getStoredTeamNotes().find(n => n.id === noteId);
+      if (!note) return;
+      const text = `📝 *${note.judul}* (${note.tag})\n${note.isi}\n— ${note.penulis} • ${note.waktu}`;
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+      showToast('Catatan disalin ke clipboard!');
+    }
+
+    function renderNotesPage() {
+      const grid = document.getElementById('notes-list-grid');
+      const emptyEl = document.getElementById('notes-empty-state');
+      const badgeEl = document.getElementById('notes-count-badge');
+      if (!grid || !emptyEl) return;
+
+      const notes = getStoredTeamNotes();
+      if (badgeEl) badgeEl.textContent = `${notes.length} Catatan`;
+
+      if (notes.length === 0) {
+        grid.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      grid.innerHTML = notes.map(note => `
+        <div class="bg-white rounded-2xl border border-amber-100/90 p-4 shadow-sm card-hover flex flex-col justify-between gap-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-lg text-[10px] font-bold bg-amber-50 text-amber-800 border border-amber-200">${escapeHtml(note.tag)}</span>
+              <span class="text-[10px] font-semibold text-slate-400">${escapeHtml(note.waktu)}</span>
+            </div>
+            <h3 class="text-sm font-extrabold text-slate-800 leading-snug">${escapeHtml(note.judul)}</h3>
+            <p class="text-xs text-slate-600 whitespace-pre-line leading-relaxed">${escapeHtml(note.isi)}</p>
+          </div>
+          <div class="pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold text-slate-500">👤 ${escapeHtml(note.penulis || 'Tim Kreatif')}</span>
+            <div class="flex items-center gap-1">
+              <button type="button" onclick="copyTeamNote('${note.id}')" title="Salin catatan" class="p-1.5 rounded-lg text-slate-500 hover:text-amber-700 hover:bg-amber-50">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+              <button type="button" onclick="deleteTeamNote('${note.id}')" title="Hapus catatan" class="p-1.5 rounded-lg text-slate-500 hover:text-rose-600 hover:bg-rose-50">
+                <i data-lucide="trash-2" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      lucide.createIcons();
+    }
+
+    function openTutorialPage() {
+      hideAllMainViews();
+      document.getElementById('tutorial-page-view').classList.remove('hidden');
+      lucide.createIcons();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openCategoryPage(category) {
+      activeCategory = category;
+
+      const metaMap = {
+        'ALL': { badge: 'Semua Agenda', title: 'Semua Jadwal 2026', subtitle: 'Seluruh agenda konten, poster & live streaming' },
+        'Konten': { badge: 'Produksi Jum\'at', title: 'Jadwal Konten Promo', subtitle: '52 jadwal konten promosi mingguan setiap hari Jum\'at' },
+        'Post Konten': { badge: 'Upload Sabtu FYP', title: 'Jadwal Post Konten (Sabtu - Jam FYP)', subtitle: '52 jadwal post rutin hari Sabtu lengkap dengan jam FYP & caption TikTok' },
+        'Poster Promo': { badge: 'Promosi Bulanan', title: 'Poster Promo Bulanan', subtitle: '12 jadwal poster promo rutin Jawara Net setiap bulan' },
+        'Live Streaming': { badge: 'Jawara Multimedia', title: 'Live Streaming Multimedia', subtitle: 'Sholat Jum\'at & Kajian Shubuh — Masjid Besar Daarul Muttaqien' },
+        'Poster': { badge: 'Hari Besar 2026', title: 'Poster Hari Besar 2026', subtitle: '23 jadwal poster peringatan hari besar nasional & keagamaan' }
+      };
+
+      const meta = metaMap[category] || metaMap['ALL'];
+      const badgeEl = document.getElementById('page-category-badge');
+      if (badgeEl) badgeEl.textContent = meta.badge;
+      document.getElementById('page-category-title').textContent = meta.title;
+      document.getElementById('page-category-subtitle').textContent = meta.subtitle;
+
+      document.querySelectorAll('.inner-cat-pill').forEach(pill => {
+        const isCurrent = pill.getAttribute('data-cat-pill') === category;
+        pill.className = isCurrent
+          ? 'inner-cat-pill px-3.5 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition-all bg-white text-slate-900 shadow-sm'
+          : 'inner-cat-pill px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all bg-white/10 text-indigo-100 hover:bg-white/20';
+      });
+
+      hideAllMainViews();
+      document.getElementById('schedule-page-view').classList.remove('hidden');
+
+      document.querySelectorAll('.bottom-nav-btn').forEach(btn => {
+        btn.className = 'bottom-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-2xl text-slate-500 hover:bg-slate-100/80';
+      });
+      const activeNav = document.getElementById('nav-' + category);
+      if (activeNav) {
+        activeNav.className = 'bottom-nav-btn flex flex-col items-center justify-center py-2 px-1 rounded-2xl bg-gradient-to-tr from-violet-600 via-fuchsia-600 to-indigo-600 text-white shadow-md shadow-violet-500/25';
+      }
+
+      renderSchedules();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function formatTanggalIndo(dateStr) {
+      if (!dateStr) return '-';
+      const hariNama = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jum\'at', 'Sabtu'];
+      const bulanNama = [
+        'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
+        'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
+      ];
+      const parts = dateStr.split('-');
+      if (parts.length !== 3) return dateStr;
+      const tahun = parseInt(parts[0], 10);
+      const bulanIdx = parseInt(parts[1], 10) - 1;
+      const hari = parseInt(parts[2], 10);
+      const d = new Date(tahun, bulanIdx, hari);
+      const namaHari = hariNama[d.getDay()] || '';
+      return `${namaHari}, ${hari} ${bulanNama[bulanIdx] || ''} ${tahun}`;
+    }
+
+    function updateUpcomingBanner(sortedList) {
+      const bannerEl = document.getElementById('upcoming-banner-text');
+      if (!bannerEl) return;
+      const todayStr = new Date().toISOString().split('T')[0];
+      const nextItem = sortedList.find(item => item.tanggal >= todayStr) || sortedList[0];
+      if (nextItem) {
+        bannerEl.textContent = `${nextItem.judul} (${formatTanggalIndo(nextItem.tanggal)})`;
+      } else {
+        bannerEl.textContent = 'Belum ada jadwal. Tekan Sync 2026 untuk memuat jadwal otomatis.';
+      }
+    }
+
+    function jumpToUpcoming() {
+      openCategoryPage('ALL');
+    }
+
+    function resetToDefault2026() {
+      if (isGasEnvironment) {
+        showToast('Menyinkronkan jadwal 2026 ke Google Sheets...');
+        google.script.run
+          .withSuccessHandler((updatedData) => {
+            schedules = Array.isArray(updatedData) && updatedData.length > 0 ? updatedData : defaultData2026;
+            renderSchedules();
+            showToast('Jadwal 2026 berhasil disinkronkan!');
+          })
+          .withFailureHandler((err) => {
+            showToast('Gagal sinkronisasi: ' + (err && err.message ? err.message : 'Coba lagi'));
+          })
+          .resetSheetToDefault2026();
+      } else {
+        schedules = generateJawaraNet2026Data();
+        localStorage.setItem('jawara_creator_2026_v7', JSON.stringify(schedules));
+        renderSchedules();
+        showToast('Jadwal 2026 berhasil disinkronkan!');
+      }
+    }
+
+    function buildScheduleCardHtml(item) {
+      let topGradient = 'from-pink-500 via-rose-500 to-amber-500';
+      let badgeCategory = 'bg-rose-50 text-rose-700 border-rose-200/80';
+      let labelCategory = '🎨 Hari Besar';
+      let datePillStyle = 'bg-rose-50/90 text-rose-800 border-rose-200/70';
+      let btnStyle = 'bg-gradient-to-r from-rose-600 to-pink-600 text-white shadow-sm shadow-rose-500/20 hover:opacity-95';
+      let btnLabel = 'Lihat Konsep Poster';
+
+      if (item.kategori === 'Konten') {
+        topGradient = 'from-cyan-500 via-sky-500 to-blue-600';
+        badgeCategory = 'bg-sky-50 text-sky-700 border-sky-200/80';
+        labelCategory = '🎬 Konten Promo';
+        datePillStyle = 'bg-sky-50/90 text-sky-800 border-sky-200/70';
+        btnStyle = 'bg-gradient-to-r from-cyan-600 to-blue-600 text-white shadow-sm shadow-blue-500/20 hover:opacity-95';
+        btnLabel = 'Baca & Salin Naskah';
+      } else if (item.kategori === 'Post Konten') {
+        topGradient = 'from-indigo-500 via-violet-500 to-purple-600';
+        badgeCategory = 'bg-indigo-50 text-indigo-700 border-indigo-200/80';
+        labelCategory = '📲 Post FYP';
+        datePillStyle = 'bg-indigo-50/90 text-indigo-800 border-indigo-200/70';
+        btnStyle = 'bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-sm shadow-indigo-500/20 hover:opacity-95';
+        btnLabel = 'Jam FYP & Caption TikTok';
+      } else if (item.kategori === 'Poster Promo') {
+        topGradient = 'from-amber-400 via-orange-500 to-rose-500';
+        badgeCategory = 'bg-amber-50 text-amber-800 border-amber-200/80';
+        labelCategory = '📣 Poster Promo';
+        datePillStyle = 'bg-amber-50/90 text-amber-900 border-amber-200/70';
+        btnStyle = 'bg-gradient-to-r from-amber-500 to-orange-600 text-white shadow-sm shadow-orange-500/20 hover:opacity-95';
+        btnLabel = 'Lihat Teks Poster Promo';
+      } else if (item.kategori === 'Live Streaming') {
+        topGradient = 'from-emerald-500 via-teal-500 to-cyan-600';
+        badgeCategory = 'bg-emerald-50 text-emerald-700 border-emerald-200/80';
+        labelCategory = '📡 Live Stream';
+        datePillStyle = 'bg-emerald-50/90 text-emerald-900 border-emerald-200/70';
+        btnStyle = 'bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-sm shadow-emerald-500/20 hover:opacity-95';
+        btnLabel = 'Lihat Rundown Live';
+      }
+
+      const isUrgent = item.prioritas === 'Sangat Penting';
+      const badgePriority = isUrgent
+        ? 'bg-slate-900 text-white'
+        : 'bg-slate-100 text-slate-600';
+
+      let statusColor = 'bg-slate-100 text-slate-700 border-slate-200/70';
+      if (item.status && item.status.includes('Siap')) statusColor = 'bg-emerald-50 text-emerald-700 border-emerald-200/80';
+      else if (item.status && item.status.includes('Persiapan')) statusColor = 'bg-amber-50 text-amber-800 border-amber-200/80';
+
+      return `
+        <article class="schedule-card-modern rounded-3xl overflow-hidden card-hover flex flex-col justify-between">
+          <div>
+            <div class="h-1.5 w-full bg-gradient-to-r ${topGradient}"></div>
+
+            <div class="p-4 sm:p-5 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-extrabold border ${badgeCategory}">
+                  ${labelCategory}
+                </span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wide ${badgePriority}">
+                  ${isUrgent ? '🔥 Utama' : '⭐ Rutin'}
+                </span>
+              </div>
+
+              <h3 class="text-[15px] sm:text-base font-extrabold text-slate-900 leading-snug">
+                ${escapeHtml(item.judul)}
+              </h3>
+
+              <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl font-bold border ${datePillStyle}">
+                  <i data-lucide="calendar" class="w-3.5 h-3.5 shrink-0"></i>
+                  <span>${formatTanggalIndo(item.tanggal)}</span>
+                </span>
+                ${item.platform ? `
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl font-semibold bg-slate-100/90 text-slate-600 max-w-full">
+                  <i data-lucide="tv" class="w-3.5 h-3.5 shrink-0 text-slate-400"></i>
+                  <span class="truncate">${escapeHtml(item.platform)}</span>
+                </span>` : ''}
+              </div>
+
+              ${item.catatan ? `
+              <div class="px-3 py-2 rounded-2xl bg-slate-50/90 border border-slate-200/60 text-xs text-slate-600 leading-relaxed">
+                ${escapeHtml(item.catatan)}
+              </div>` : ''}
+
+              ${item.naskah || item.linkAset ? `
+              <div class="flex items-center gap-2 pt-0.5">
+                ${item.naskah ? `
+                <button onclick="openScriptModal('${item.id}')" class="flex-1 py-2.5 px-3.5 rounded-2xl text-xs font-extrabold flex items-center justify-center gap-1.5 transition-all ${btnStyle}">
+                  <i data-lucide="file-text" class="w-3.5 h-3.5 shrink-0"></i>
+                  <span class="truncate">${btnLabel}</span>
+                </button>` : ''}
+                ${item.linkAset ? `
+                <a href="${escapeHtml(item.linkAset)}" target="_blank" rel="noopener noreferrer" title="Buka File / Aset" class="py-2.5 px-3 rounded-2xl text-xs font-bold flex items-center justify-center gap-1 border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 transition-colors shrink-0">
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                  <span>Aset</span>
+                </a>` : ''}
+              </div>` : ''}
+            </div>
+          </div>
+
+          <div class="p-3.5 bg-slate-50/90 border-t border-slate-200/70 space-y-2.5">
+            <div class="grid grid-cols-2 gap-2">
+              <div class="px-2.5 py-2 rounded-2xl border ${statusColor} flex flex-col justify-center">
+                <span class="text-[9px] font-bold uppercase tracking-wider opacity-75">Status Progres</span>
+                <span class="text-[11px] font-extrabold truncate mt-0.5">${escapeHtml(item.status)}</span>
+              </div>
+              <div class="px-2.5 py-2 rounded-2xl bg-white border border-slate-200/80 text-slate-700 flex flex-col justify-center">
+                <span class="text-[9px] font-bold uppercase tracking-wider text-slate-400">Penanggung Jawab</span>
+                <span class="text-[11px] font-extrabold truncate mt-0.5">👤 ${escapeHtml(item.pic || 'Ubed')}</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="editSchedule('${item.id}')" class="py-2 px-3 rounded-2xl text-[11px] font-extrabold bg-white border border-slate-200/90 text-slate-700 hover:text-violet-700 hover:border-violet-200 hover:bg-violet-50/60 transition-colors flex items-center justify-center gap-1.5">
+                <i data-lucide="edit-3" class="w-3.5 h-3.5"></i>
+                <span>Edit Jadwal</span>
+              </button>
+              <button onclick="deleteSchedule('${item.id}')" class="py-2 px-3 rounded-2xl text-[11px] font-extrabold bg-white border border-slate-200/90 text-slate-600 hover:text-rose-600 hover:border-rose-200 hover:bg-rose-50/60 transition-colors flex items-center justify-center gap-1.5">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                <span>Hapus</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderSchedules() {
+      const grid = document.getElementById('schedule-grid');
+      const emptyState = document.getElementById('empty-state');
+      const selectedMonth = document.getElementById('filter-bulan').value;
+      const selectedSub = document.getElementById('filter-sublive').value;
+      const searchQuery = document.getElementById('search-input').value.toLowerCase().trim();
+
+      const totalKonten = schedules.filter(s => s.kategori === 'Konten' || s.kategori === 'Post Konten').length;
+      const totalLive = schedules.filter(s => s.kategori === 'Live Streaming').length;
+      const totalPoster = schedules.filter(s => s.kategori === 'Poster' || s.kategori === 'Poster Promo').length;
+
+      document.getElementById('stat-konten').textContent = totalKonten;
+      document.getElementById('stat-live').textContent = totalLive;
+      document.getElementById('stat-poster').textContent = totalPoster;
+      document.getElementById('stat-total').textContent = schedules.length;
+
+      const sorted = [...schedules].sort((a, b) => a.tanggal.localeCompare(b.tanggal));
+      updateUpcomingBanner(sorted);
+
+      const filtered = sorted.filter(item => {
+        const matchCat = activeCategory === 'ALL' || item.kategori === activeCategory;
+        const itemMonth = item.tanggal ? item.tanggal.split('-')[1] : '';
+        const matchMonth = selectedMonth === 'ALL' || itemMonth === selectedMonth;
+
+        let matchSub = true;
+        if (selectedSub === 'JUMAT') {
+          matchSub = item.judul.toLowerCase().includes("jum'at") || item.judul.toLowerCase().includes("jumat");
+        } else if (selectedSub === 'KAJIAN') {
+          matchSub = item.judul.toLowerCase().includes('kajian');
+        } else if (selectedSub === 'PROMO_BULANAN') {
+          matchSub = item.kategori === 'Poster Promo';
+        }
+
+        const matchSearch = !searchQuery ||
+          item.judul.toLowerCase().includes(searchQuery) ||
+          (item.platform && item.platform.toLowerCase().includes(searchQuery)) ||
+          (item.catatan && item.catatan.toLowerCase().includes(searchQuery)) ||
+          (item.naskah && item.naskah.toLowerCase().includes(searchQuery)) ||
+          (item.pic && item.pic.toLowerCase().includes(searchQuery));
+
+        return matchCat && matchMonth && matchSub && matchSearch;
+      });
+
+      const countEl = document.getElementById('page-result-count');
+      if (countEl) countEl.textContent = `${filtered.length} jadwal`;
+
+      const ideCount = filtered.filter(i => !i.status || i.status.includes('Ide')).length;
+      const prosesCount = filtered.filter(i => i.status && i.status.includes('Persiapan')).length;
+      const siapCount = filtered.filter(i => i.status && i.status.includes('Siap')).length;
+      if (document.getElementById('prog-ide')) document.getElementById('prog-ide').textContent = ideCount;
+      if (document.getElementById('prog-proses')) document.getElementById('prog-proses').textContent = prosesCount;
+      if (document.getElementById('prog-siap')) document.getElementById('prog-siap').textContent = siapCount;
+
+      renderLiveChecklist();
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(item => buildScheduleCardHtml(item)).join('');
+      lucide.createIcons();
+    }
+
+    function openInstallGuideModal() {
+      const modal = document.getElementById('install-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeInstallGuideModal() {
+      const modal = document.getElementById('install-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openFormModal(isEdit = false) {
+      const modal = document.getElementById('form-modal');
+      document.getElementById('modal-title').textContent = isEdit ? 'Edit Jadwal 2026' : 'Tambah Jadwal Baru 2026';
+      if (!isEdit) {
+        document.getElementById('schedule-form').reset();
+        document.getElementById('edit-id').value = '';
+        document.getElementById('input-link-aset').value = '';
+        document.getElementById('input-tanggal').value = new Date().toISOString().split('T')[0];
+        document.getElementById('input-pic').value = currentUser && currentUser.nama ? currentUser.nama : 'Ubed';
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeFormModal() {
+      const modal = document.getElementById('form-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function handleSaveSchedule(e) {
+      e.preventDefault();
+      const editId = document.getElementById('edit-id').value;
+      const newItem = {
+        id: editId || 'jc-2026-' + Date.now(),
+        judul: document.getElementById('input-judul').value.trim(),
+        kategori: document.getElementById('input-kategori').value,
+        tanggal: document.getElementById('input-tanggal').value,
+        platform: document.getElementById('input-platform').value.trim(),
+        prioritas: document.getElementById('input-prioritas').value,
+        status: document.getElementById('input-status').value,
+        pic: document.getElementById('input-pic').value.trim() || 'Ubed',
+        catatan: document.getElementById('input-catatan').value.trim(),
+        linkAset: document.getElementById('input-link-aset').value.trim(),
+        naskah: document.getElementById('input-naskah').value.trim()
+      };
+
+      if (isGasEnvironment) {
+        showToast('Menyimpan ke Google Sheets...');
+        google.script.run
+          .withSuccessHandler((updatedData) => {
+            schedules = updatedData;
+            renderSchedules();
+            renderMyTasksPage();
+            showToast('Tersimpan di Google Sheets!');
+          })
+          .saveScheduleToSheet(newItem);
+      } else {
+        if (editId) {
+          const idx = schedules.findIndex(s => s.id === editId);
+          if (idx > -1) schedules[idx] = newItem;
+        } else {
+          schedules.push(newItem);
+        }
+        localStorage.setItem('jawara_creator_2026_v7', JSON.stringify(schedules));
+        renderSchedules();
+        renderMyTasksPage();
+        showToast(editId ? 'Jadwal berhasil diperbarui!' : 'Jadwal baru ditambahkan!');
+      }
+
+      closeFormModal();
+    }
+
+    function editSchedule(id) {
+      const item = schedules.find(s => s.id === id);
+      if (!item) return;
+
+      document.getElementById('edit-id').value = item.id;
+      document.getElementById('input-judul').value = item.judul;
+      document.getElementById('input-kategori').value = item.kategori;
+      document.getElementById('input-tanggal').value = item.tanggal;
+      document.getElementById('input-platform').value = item.platform || '';
+      document.getElementById('input-prioritas').value = item.prioritas;
+      document.getElementById('input-status').value = item.status || 'Ide / Konsep';
+      document.getElementById('input-pic').value = item.pic || 'Ubed';
+      document.getElementById('input-catatan').value = item.catatan || '';
+      document.getElementById('input-link-aset').value = item.linkAset || '';
+      document.getElementById('input-naskah').value = item.naskah || '';
+
+      openFormModal(true);
+    }
+
+    function deleteSchedule(id) {
+      if (isGasEnvironment) {
+        showToast('Menghapus dari Google Sheets...');
+        google.script.run
+          .withSuccessHandler((updatedData) => {
+            schedules = updatedData;
+            renderSchedules();
+            renderMyTasksPage();
+            showToast('Jadwal berhasil dihapus.');
+          })
+          .deleteScheduleFromSheet(id);
+      } else {
+        schedules = schedules.filter(s => s.id !== id);
+        localStorage.setItem('jawara_creator_2026_v7', JSON.stringify(schedules));
+        renderSchedules();
+        renderMyTasksPage();
+        showToast('Jadwal berhasil dihapus.');
+      }
+    }
+
+    function openScriptModal(id) {
+      const item = schedules.find(s => s.id === id);
+      if (!item) return;
+
+      activeScriptItem = item;
+      document.getElementById('script-modal-title').textContent = item.judul;
+      document.getElementById('script-modal-date').textContent = '📅 ' + formatTanggalIndo(item.tanggal);
+      document.getElementById('script-modal-platform').textContent = item.platform || 'Jawara Net / Multimedia';
+      document.getElementById('script-modal-body').textContent = item.naskah || 'Belum ada catatan naskah.';
+
+      const modal = document.getElementById('script-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function copyWaReminderText() {
+      if (!activeScriptItem) return;
+      const reminder = `📌 *PENGINGAT JADWAL JAWARA CREATOR 2026*\n• Agenda: ${activeScriptItem.judul}\n• Tanggal: ${formatTanggalIndo(activeScriptItem.tanggal)}\n• Platform: ${activeScriptItem.platform || '-'}\n• PIC: ${activeScriptItem.pic || 'Ubed'}\n• Catatan: ${activeScriptItem.catatan || '-'}${activeScriptItem.linkAset ? `\n• Link Aset: ${activeScriptItem.linkAset}` : ''}`;
+      const textarea = document.createElement('textarea');
+      textarea.value = reminder;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+      showToast('Info pengingat WA tim berhasil disalin!');
+    }
+
+    function closeScriptModal() {
+      const modal = document.getElementById('script-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function copyScriptText() {
+      const text = document.getElementById('script-modal-body').innerText;
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+      showToast('Teks berhasil disalin!');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('-translate-y-20', 'opacity-0');
+      setTimeout(() => {
+        toast.classList.add('-translate-y-20', 'opacity-0');
+      }, 3000);
+    }
+
+    function escapeHtml(text) {
+      if (!text) return '';
+      return text
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+  </script>
+</body>
+</html>
